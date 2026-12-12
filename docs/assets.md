@@ -41,3 +41,7 @@ Both photos were downloaded from Unsplash as 2400-pixel-wide WebP files under th
 The hero uses [Climbers traverse a snowy mountain ridge](https://unsplash.com/photos/climbers-traverse-a-snowy-mountain-ridge-f_mOprcO57w) by Andris Gangis under the [Unsplash License](https://unsplash.com/license). The French Alps photograph is stored in frontend/src/assets/brand/ridge.webp. The fictional company's origin is Boulder, Colorado.
 
 The four fictional portraits were generated together using the approved layout as a visual reference. The exact generation prompt follows entry 122 in docs/prompt-log.md. Each quadrant was exported as a separate 480 × 480 WebP in frontend/src/assets/brand. Ethan and Claire occupy the upper row, Marcus and Maya the lower row. The four values use original inline SVGs in About.tsx.
+
+## Contact Us (FR-21)
+
+[Calm turquoise lake reflects pine forest and mountains](https://unsplash.com/photos/calm-turquoise-lake-reflects-pine-forest-and-mountains-qIRMpfkdg_Y) by Nathalie Lays, [Unsplash License](https://unsplash.com/license). Stored locally as frontend/src/assets/brand/lake.webp at 2200 pixels wide. Support icons are inline SVGs.

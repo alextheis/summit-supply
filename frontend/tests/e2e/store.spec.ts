@@ -42,3 +42,30 @@ for (const width of [390, 1440]) {
     await expect(page.locator('article')).toHaveCount(20)
   })
 }
+
+for (const width of [390, 1440]) {
+  test('support links and local-only contact simulation at ' + width, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('http://127.0.0.1:5173/')
+    for (const name of ['Shipping', 'Sizing']) {
+      await page.getByRole('link', { name, exact: true }).click()
+      await expect(page.locator('#' + name.toLowerCase() + ' p')).toBeVisible()
+      await page.goBack()
+    }
+    await page.locator('footer').getByRole('link', { name: 'Contact Us' }).click()
+    await expect(page.locator('details')).toHaveCount(6)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+    const submit = page.getByRole('button', { name: 'Simulate submission' })
+    await submit.click()
+    await expect(page.getByRole('alert')).toHaveCount(4)
+    const requests: string[] = []
+    page.on('request', (req) => requests.push(req.url()))
+    await page.getByLabel('Full name').fill('Alex Morgan')
+    await page.getByLabel('Email address').fill('alex@example.com')
+    await page.getByLabel('Inquiry category').selectOption('Shipping')
+    await page.getByLabel('Message').fill('Demo shipping question')
+    await submit.click()
+    await expect(page.getByRole('status')).toContainText('not sent or saved')
+    expect(requests).toEqual([])
+  })
+}

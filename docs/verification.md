@@ -41,3 +41,9 @@ Home.test.tsx first failed because the page was absent. After implementation, ma
 ## About Us (FR-20)
 
 The initial component test failed on the missing About module. Following implementation, all six Vitest tests and the production build passed. In-app browser checks at 1440 and 390 pixels found no horizontal overflow. All four local portraits loaded at 480 pixels wide, aligned in one desktop row and stacked on mobile. The mobile Shop gear link opened /shop with 20 product cards. Standalone Playwright scenarios were added but have not been executed for this page.
+
+## Contact Us (FR-21)
+
+The contact test initially failed to resolve the missing module. After implementation 36 Python tests and 11 React tests passed with one Python warning. Ruff and the production build passed. Component tests checked that submissions with and without an order reference cleared fields and made no fetch, XMLHttpRequest.send or Storage.setItem calls.
+
+In-app browser checks at 1440 and 390 pixels showed matching viewport and document widths, with two form columns on desktop and one on mobile. Empty submission showed four errors. Synthetic submissions with and without SS-2026-8F4K2M showed the simulation confirmation. Both homepage support links opened their respective answers. Playwright listed nine tests, including two new contact scenarios. Standalone Playwright execution remains pending.

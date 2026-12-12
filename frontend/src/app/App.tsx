@@ -1,3 +1,4 @@
+import { Contact } from '../features/contact/Contact'
 import { About } from '../pages/About'
 import { Home } from '../pages/Home'
 import { Checkout } from '../features/checkout/Checkout'
@@ -93,7 +94,8 @@ export function App() {
     if (anchor) anchor.scrollIntoView()
     else document.documentElement.scrollTop = 0
   }, [pathname, hash, status])
-  const isAbout = pathname.replace(/\/+$/, '').toLowerCase() === '/about'
+  const page = pathname.replace(/\/+$/, '').toLowerCase()
+  const infoPage = page === '/about' || page === '/contact'
   const catalog = <Catalog products={products} />
   return (
     <CartProvider products={products}>
@@ -102,16 +104,20 @@ export function App() {
       </div>
       <main
         className={
-          isAbout ? 'about-page' : pathname === '/' && status === 'ready' ? 'store-home' : 'wrap'
+          infoPage
+            ? page.slice(1) + '-page'
+            : pathname === '/' && status === 'ready'
+              ? 'store-home'
+              : 'wrap'
         }
       >
-        {!isAbout && status === 'loading' ? (
+        {!infoPage && status === 'loading' ? (
           <div className="gear pt-10" aria-label="Loading inventory">
             {Array.from({ length: 8 }, (_, i) => (
               <div key={i} className="photo animate-pulse" />
             ))}
           </div>
-        ) : !isAbout && status === 'error' && !(pathname === '/checkout' && products.length) ? (
+        ) : !infoPage && status === 'error' && !(pathname === '/checkout' && products.length) ? (
           <section role="alert" className="my-16">
             <h2>Inventory is temporarily unavailable.</h2>
             <button className="under" onClick={refresh}>
@@ -126,37 +132,12 @@ export function App() {
             <Route path="/checkout" element={<Checkout refresh={refresh} />} />
             <Route path="/cart" element={<Cart />} />
             <Route path="/about" element={<About />} />
-            <Route
-              path="/contact"
-              element={
-                <>
-                  <h1>Contact us</h1>
-                  <section className="my-8" id="shipping">
-                    <h2>Shipping</h2>
-                    <p>
-                      US standard shipping takes five business days and costs $7, or is free on
-                      orders of $100 or more. Express takes two business days and costs $15.
-                      Counting starts the next day and excludes weekends only.
-                    </p>
-                  </section>
-                  <section className="my-8" id="sizing">
-                    <h2>Sizing</h2>
-                    <p>
-                      Select a size on the product page to check availability. Apparel and footwear
-                      stock is tracked separately for each size.
-                    </p>
-                  </section>
-                  <p>
-                    Summit Supply is a demonstration store. Customer support is not yet available.
-                  </p>
-                </>
-              }
-            />
+            <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<Missing />} />
           </Routes>
         )}
       </main>
-      {isAbout || pathname === '/' ? (
+      {infoPage || pathname === '/' ? (
         <footer className="home-footer">
           <div className="wrap">
             <Brand />

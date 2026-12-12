@@ -131,3 +131,19 @@ Use large landscape photography, alternating image and text sections, generous s
 ## About Us layout revision (prompts 120–121)
 
 The minimalist layout supersedes the editorial layout in prompt 119. Keep the snowy ridge hero and cream studio portraits. Use cream backgrounds, bold headings, fine dividers and compact team profiles. Replace alternating photo panels with text sections.
+
+## Contact Us layout (prompt 124)
+
+Use a panoramic landscape banner, fictional support information cards, a clearly labeled simulated contact form and expandable shipping, returns and sizing FAQs. Preserve the homepage support links to the shipping and sizing sections.
+
+## Contact Us banner (prompt 125)
+
+Use a panoramic photograph of a tranquil alpine lake with the headline “How can we help?” Store the photograph locally.
+
+## Contact form (prompt 126)
+
+Include name, email, inquiry category, optional order confirmation number and message. Validate fields inline. Explain that the form is simulated and confirm that no message was sent or saved.
+
+## Contact Us FAQs (prompt 127)
+
+Use six expandable questions covering shipping costs and delivery times, returns and exchanges, product sizing, order changes and cancellations, product availability and equipment care. Keep shipping and sizing directly linkable. The preview uses the proposed fictional support details.

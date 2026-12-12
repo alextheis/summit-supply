@@ -1383,3 +1383,63 @@ looks good
 ```
 
 Approved the minimalist About Us page implemented for FR-20.
+
+## 124. Contact Us layout
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Selected the branded Contact Us layout for FR-21. See docs/design.md.
+
+## 125. Contact Us banner
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+A
+```
+
+Selected the alpine lake banner and headline for FR-21.
+
+## 126. Contact form selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Selected the enhanced contact form for FR-21. See docs/design.md.
+
+## 127. Contact Us FAQ selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Selected six expandable FAQs for the Contact Us preview. See docs/design.md.
+
+## 128. Contact Us implementation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Approved the branded Contact Us preview for FR-21.
+
+## 129. Contact Us feedback
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+its good
+```
+
+Approved the Contact Us page for FR-21.

@@ -86,7 +86,7 @@ Verify navigation and simulated support without outbound messages or stored form
 - [ ] T045 [P] [US4] Exercise US4, footer links, FAQs, form validation and no transmission in frontend/tests/e2e/store.spec.ts.
 - [x] T046 [US4] Source licensed landscape photos and generate fictional leader portraits in frontend/src/assets/brand/. Record sources and verbatim prompts in docs/assets.md and docs/prompt-log.md.
 - [x] T047 [US4] Build frontend/src/pages/Home.tsx with current featured inventory and category links and frontend/src/pages/About.tsx per FR-19–20.
-- [ ] T048 [US4] Build support and simulated form in frontend/src/features/contact/Contact.tsx and connect all routes in frontend/src/app/App.tsx.
+- [x] T048 [US4] Build support and simulated form in frontend/src/features/contact/Contact.tsx and connect all routes in frontend/src/app/App.tsx.
 
 ## 8. Verification and handoff
 
