@@ -2,7 +2,7 @@
 
 Alexander Theis · CSE 5234 · Option 1 · Individual project
 
-Phase 5 foundation preview. The database, API entry points and React navigation shell are available. Catalog and checkout functionality are still pending.
+The shop at http://127.0.0.1:5173/shop reads the inventory API and supports search, filters, product details and a persistent cart. Guest checkout supports simulated payment, review and a printable receipt.
 
 ## Local development
 
@@ -14,8 +14,26 @@ python3 manage.py setup
 python3 manage.py start
 ```
 
-Open [the shell](http://localhost:5173), [inventory documentation](http://localhost:8001/docs) and [order documentation](http://localhost:8002/docs). Press Ctrl+C to stop. If a port is busy, stop the process using that port before restarting. If downloading packages times out, check connectivity and rerun setup. Existing configuration and seeded inventory are preserved.
+Open [the storefront](http://localhost:5173), [inventory documentation](http://localhost:8001/docs) and [order documentation](http://localhost:8002/docs). Press Ctrl+C to stop. If a port is busy, stop the process using that port before restarting. If downloading packages times out, check connectivity and rerun setup. Existing configuration and seeded inventory are preserved.
 
 Run `python3 manage.py test` for current Python and React tests. Use `python3 manage.py inspect` to view stock and order summaries. Stop the services before running `python3 manage.py reset`. Typing RESET deletes demonstration orders and restores seed stock. Use synthetic data only.
 
 See [verification](docs/verification.md), [tasks](specs/001-summit-supply/tasks.md), [plan](specs/001-summit-supply/plan.md), [specification](specs/001-summit-supply/spec.md), [constitution](.specify/memory/constitution.md) and [prompt history](docs/prompt-log.md). GitHub Spec Kit 1.5.1.dev0 configuration is in .specify. The Codex integration files are preserved in spec-kit-codex/skills because the workspace restricts .agents.
+
+
+## Demonstrating checkout
+
+Use synthetic details only. Starting with an empty cart and fresh seed data, add one Ridgeline 28L Daypack. Select View cart, Checkout and Fill Demo Data. Continue with Standard delivery. The $89.99 pack plus $7 shipping totals $96.99. Standard shipping becomes free at a merchandise subtotal of $100, including exactly $100. Express always costs $15.
+
+Select Visa ending 0002 for a decline or Mastercard ending 9999 for a processing error. Review and place the simulated order. The cart should remain intact. Go back and choose Visa ending 4242 or Mastercard ending 5555, then review and place the order. Use Print / Save as PDF before refreshing. The receipt is held in memory and refreshing removes it. Use `python3 manage.py inspect` to check persisted orders and remaining stock. If the status is uncertain, retry with the same details in the same tab.
+
+## Browser tests
+
+Stop the local development server with Ctrl+C first. After setup, run the following from the repository root.
+
+```sh
+cd frontend
+npm run test:e2e
+```
+
+Playwright starts the services and Vite on ports 8001, 8002 and 5173 using a disposable SQLite database. The test runner uses the Chromium installation from setup. Run it in a terminal that permits Chromium to launch. The Python and Vitest command above runs independently of the browser suite.

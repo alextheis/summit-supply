@@ -1,0 +1,268 @@
+.checkout-head :is(nav, .bag, .shipping) {
+  display: none;
+}
+.checkout-head .mast {
+  display: flex;
+  justify-content: center;
+}
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 6%;
+  max-width: 1130px;
+  margin: auto;
+  align-items: start;
+  color: var(--pine);
+}
+.checkout-layout section,
+.checkout-layout fieldset,
+.bill {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.checkout-layout ol {
+  display: flex;
+  gap: 6%;
+  border-bottom: 1px solid var(--edge);
+  margin-bottom: 24px;
+}
+.checkout-layout li {
+  padding: 12px 0;
+  color: #49594f;
+}
+.checkout-layout [aria-current] {
+  border-bottom: 3px solid #b95724;
+  color: var(--pine);
+  font-weight: 700;
+}
+.checkout-layout h1 {
+  font-size: clamp(30px, 4vw, 43px);
+  margin: 16px 0;
+}
+.checkout-layout h2,
+.bill summary {
+  font: 750 21px Manrope;
+  letter-spacing: -0.035em;
+}
+.checkout-layout h2 {
+  margin: 20px 0 8px;
+}
+.checkout-layout p {
+  margin-bottom: 14px;
+  color: #29352e;
+}
+.checkout-layout small {
+  display: block;
+  font-size: 14px;
+  color: #4d5d53;
+  font-weight: 400;
+}
+.checkout-layout .under {
+  color: var(--pine);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-weight: 500;
+}
+.checkout-layout .primary {
+  background: var(--pine);
+  border-radius: 4px;
+  padding: 15px 22px;
+  color: white;
+}
+.checkout-layout .controls {
+  margin-top: 32px;
+}
+.checkout-layout .notice,
+.checkout-layout [role='alert'] {
+  color: #943509;
+  background: #fcf1e8;
+  padding: 10px;
+}
+.infofields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+.infofields > div:first-child,
+.infofields > div:nth-child(4) {
+  grid-column: 1/-1;
+}
+.infofields label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.infofields :is(input, select) {
+  display: block;
+  border: 1px solid #aab4ab;
+  border-radius: 4px;
+  padding: 12px;
+  width: 100%;
+  margin-top: 5px;
+  background: white;
+}
+.infofields [aria-invalid='true'] {
+  border-color: #943509;
+}
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  margin: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.choice span {
+  flex: 1;
+}
+.choice:has(:checked) {
+  border-color: var(--pine);
+  box-shadow: inset 0 0 0 1px var(--pine);
+}
+.choice input {
+  accent-color: var(--pine);
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.bill {
+  position: sticky;
+  top: 24px;
+  margin-top: 72px;
+  border-radius: 8px;
+  background: #f5f2e9;
+  padding: 26px;
+}
+.bill summary {
+  list-style: none;
+}
+.bill summary b {
+  float: right;
+  font-size: 16px;
+}
+.bill details[open] summary b {
+  display: none;
+}
+.billitem {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid #d4d5cb;
+  break-inside: avoid;
+}
+.billitem img {
+  width: 100%;
+  border-radius: 5px;
+}
+.bill .row {
+  margin-top: 13px;
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+.bill .grand {
+  border-top: 1px solid #d4d5cb;
+  padding-top: 15px;
+  font-size: 20px;
+}
+.receipt .bill {
+  margin-top: 16px;
+}
+@media (max-width: 800px) {
+  main .checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .checkout-layout section,
+  .checkout-layout .bill {
+    width: 100%;
+  }
+  .checkout-layout .bill {
+    position: static;
+    order: -1;
+    margin: 0;
+    padding: 16px;
+  }
+  .bill summary {
+    font-size: 17px;
+  }
+  .bill summary b:after {
+    content: '  ⌄';
+  }
+  .checkout-layout ol {
+    gap: 0;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .checkout-layout .controls {
+    flex-wrap: wrap;
+  }
+  .checkout-layout .primary {
+    flex: 1;
+    min-width: 185px;
+  }
+  .infofields {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  header,
+  footer,
+  .checkout-layout .controls {
+    display: none !important;
+  }
+  .checkout-layout,
+  .checkout-layout .bill {
+    display: block;
+    position: static;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+  .bill details::details-content {
+    content-visibility: visible !important;
+    display: block !important;
+  }
+  .bill summary b {
+    display: none;
+  }
+  .billitem {
+    grid-template-columns: 55px 1fr;
+    padding: 6px;
+  }
+  .checkout-layout h2,
+  .checkout-layout p {
+    margin: 4px 0;
+  }
+}
+
+.checkout-layout .primary:hover:not(:disabled) {
+  background: #23533e;
+}
+.checkout-layout fieldset button {
+  margin: 0;
+}
+.checkout-layout fieldset button:disabled {
+  text-decoration: none;
+}
+.checkout-layout .bill details {
+  border: none;
+  padding: 0;
+}
+.checkout-layout .bill summary {
+  cursor: pointer;
+}
+.checkout-layout .billitem > div,
+.infofields > div {
+  min-width: 0;
+}
+.checkout-head .mast {
+  padding-block: 20px;
+}

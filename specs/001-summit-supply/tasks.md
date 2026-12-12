@@ -35,29 +35,29 @@ SC-02 and SC-05. Block story work until setup, isolation and reset are repeatabl
 
 First demonstrable increment. Find a pack, add it, reload, edit and empty the cart.
 
-- [ ] T018 [P] [US1] Test inventory list, name, ID, 404 and changed quantities after a purchase in tests/integration/test_inventory.py.
+- [x] T018 [P] [US1] Test inventory list, name, ID, 404 and changed quantities after a purchase in tests/integration/test_inventory.py and tests/integration/test_persistence.py.
 - [ ] T019 [P] [US1] Test sizes, filters, sorting, cart reducer, undo and shipping progress in frontend/src/features/cart/cart.test.tsx.
 - [ ] T020 [P] [US1] Exercise all US1 acceptance cases in tests/e2e/catalog.spec.ts including mobile details and synchronized drawers.
-- [ ] T021 [US1] Implement inventory queries in services/inventory/products.py and register routes in services/inventory/main.py.
-- [ ] T022 [US1] Add typed inventory requests in frontend/src/api/inventory.ts and URL filters, availability labels and sorting in frontend/src/features/catalog/Catalog.tsx.
-- [ ] T023 [US1] Prepare local product photos in frontend/src/assets/products/ and record prompts and provenance in docs/prompt-log.md and docs/assets.md.
-- [ ] T024 [US1] Implement persistent cart context, full cart, mini cart and shipping progress in frontend/src/features/cart/Cart.tsx.
-- [ ] T025 [US1] Build zoom, specifications, size controls, recommendations and add confirmation in frontend/src/features/product/Product.tsx. Connect routes in frontend/src/app/App.tsx.
+- [x] T021 [US1] Implement inventory queries in services/inventory/products.py and register routes in services/inventory/main.py.
+- [x] T022 [US1] Add typed inventory requests in frontend/src/api/inventory.ts and URL filters, availability labels and sorting in frontend/src/features/catalog/Catalog.tsx.
+- [x] T023 [US1] Prepare local product photos in frontend/public/products/ and record prompts and provenance in docs/prompt-log.md and docs/assets.md.
+- [x] T024 [US1] Implement persistent cart context, full cart, mini cart and shipping progress in frontend/src/features/cart/Cart.tsx.
+- [x] T025 [US1] Build zoom, specifications, size controls, recommendations and add confirmation in frontend/src/features/product/Product.tsx. Connect routes in frontend/src/app/App.tsx.
 
 ## 4. US2 · Purchase (P1)
 
 Complete two distinct purchases and match receipts to persisted records after restart.
 
-- [ ] T026 [P] [US2] Test read-only preview and submit contracts, invalid inputs, revised prices and synthetic payments in tests/integration/test_orders.py.
-- [ ] T027 [P] [US2] Test cent totals, exact $100 fixture, shipping dates and validation in services/orders/test_pricing.py.
-- [ ] T028 [P] [US2] Test US2 checkout, back navigation, decline recovery, receipt printing and refresh in tests/e2e/checkout.spec.ts.
-- [ ] T029 [P] [US2] Test inline validation and demo data in frontend/src/features/checkout/Checkout.test.tsx.
-- [ ] T030 [US2] Build Pydantic input schemas and safe demo codes in services/orders/schemas.py per FR-13 and FR-15.
-- [ ] T031 [US2] Implement server totals, date rules, payment simulation and preview in services/orders/pricing.py.
-- [ ] T032 [US2] Implement atomic order persistence and conditional deductions in services/orders/checkout.py per plan decision 5. Register both routes in services/orders/main.py.
-- [ ] T033 [US2] Connect frontend/src/api/orders.ts and frontend/src/features/checkout/Checkout.tsx to preview, validate, reconfirm price changes and submit with a stable key.
-- [ ] T034 [US2] Build printable receipt in frontend/src/features/confirmation/Receipt.tsx and connect checkout routes in frontend/src/app/App.tsx. Clear cart only on confirmation.
-- [ ] T035 [US2] Compare AC-04 success snapshots before and after service restart in tests/integration/test_persistence.py.
+- [x] T026 [P] [US2] Test read-only preview and submit contracts, invalid inputs, revised prices and synthetic payments in tests/integration/test_orders.py.
+- [x] T027 [P] [US2] Test cent totals, exact $100 fixture, shipping dates and validation in services/orders/test_pricing.py.
+- [ ] T028 [P] [US2] Test US2 checkout, back navigation, decline recovery, receipt printing and refresh in frontend/tests/e2e/checkout.spec.ts.
+- [x] T029 [P] [US2] Test inline validation and demo data in frontend/src/features/checkout/Checkout.test.tsx.
+- [x] T030 [US2] Build Pydantic input schemas and safe demo codes in services/orders/schemas.py per FR-13 and FR-15.
+- [x] T031 [US2] Implement server totals, date rules, payment simulation and preview in services/orders/pricing.py.
+- [x] T032 [US2] Implement atomic order persistence and conditional deductions in services/orders/checkout.py per plan decision 5. Register both routes in services/orders/main.py.
+- [x] T033 [US2] Connect frontend/src/api/orders.ts and frontend/src/features/checkout/Checkout.tsx to preview, validate, reconfirm price changes and submit with a stable key.
+- [x] T034 [US2] Build printable receipt in frontend/src/features/confirmation/Receipt.tsx and connect checkout routes in frontend/src/app/App.tsx. Clear cart only on confirmation.
+- [x] T035 [US2] Compare AC-04 success snapshots before and after service restart in tests/integration/test_persistence.py.
 
 ## 5. US3 · Stock conflicts (P1)
 

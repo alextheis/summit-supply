@@ -727,3 +727,274 @@ alextheis@Alexanders-MacBook-Air-2 Final Exam %
 ```
 
 Confirmed local main with no commits or remotes. Verified ignore rules. Workspace blocked staging at .git/index.lock. Provided local commit commands.
+
+## 68. Initial commit verification
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git log --oneline
+
+git status
+
+8cd78ed (**HEAD** -> **main**) feat: initialize application foundation, database and development tooling
+
+6fc0aad docs: establish approved specifications and technical plan
+
+On branch main
+
+nothing to commit, working tree clean
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Verified both commits on main and a clean working tree before logging this message. No remote configured. Proposed storefront visual directions for review.
+
+## 69. Storefront visual direction
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+b
+```
+
+Selected Modern Alpine. Recorded the direction in docs/design.md. Logo selection pending.
+
+## 70. Logo preference
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Summit monogram indicated before interruption. Comparison requested next.
+
+## 71. Logo comparison
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+**enerate a visual comparison of all four logo options&#x20;**
+```
+
+Requested a four-concept comparison board.
+
+## 72. Logo board generation
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create one polished landscape 3:2 identity presentation board for original premium outdoor equipment brand SUMMIT SUPPLY. A precise balanced 2x2 grid on solid warm ivory #F7F5EB, hairline sage central dividers, generous margins. Four DIFFERENT vector-style logo lockups of equal optical weight in deep forest green #173E30, touches of burnt orange #BC5123. Each quadrant has a small neat understated typographic label top left, with the large logo centered below. No overall title, no paragraphs, no mockups, no extra symbols, no watermarks, no texture or shadows. Crisp accurate spelling. Top left label “A   MOUNTAIN AND SUN” with a clean open outline of two overlapping angular peaks, a solid burnt-orange rising sun, friendly heavy uppercase SUMMIT SUPPLY wordmark below. Top right label “B   SUMMIT MONOGRAM” with a bold solid angular mountain silhouette carved through by a clearly legible S-shaped negative-space switchback, a singular highly distinctive geometric capital S mountain monogram; below it bold tight uppercase technical sans SUMMIT SUPPLY. Bottom left label “C   MINIMALIST RIDGELINE” with an elegant thin single continuous asymmetric ridge line above very widely tracked light uppercase SUMMIT SUPPLY. Bottom right label “D   OUTDOOR BADGE” with a compact refined round double-ring expedition patch, forest green, SUMMIT SUPPLY curving along upper rim, stylized mountain panorama in center, tiny orange accents, EST. 2018 on lower arc. No separate wordmark outside badge. Equal presentation, logos easy to compare, beautiful contemporary Swiss brand guidelines art direction.
+```
+
+Artifact reference: Summit Supply A–D comparison board in the design conversation.
+
+## 73. Final logo selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+C
+```
+
+Selected Minimalist Ridgeline after comparing the four options. Applied a vector adaptation in the header and a compact favicon.
+
+## 74. Typography
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Selected Manrope headings and Inter body text. Bundled Latin variable fonts via Fontsource with local license files.
+
+## 75. Product photography direction
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+ill go with A
+```
+
+Selected pure white studio photography.
+
+## 76. First product photo
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Square 1:1 premium e-commerce studio product photograph for Summit Supply. A single original Ridgeline 28L hiking daypack standing naturally upright, centered with 10 percent breathing room at top and bottom, front three-quarter view showing its right side and a glimpse of the padded harness. Pure white seamless background #FFFFFF, no gray horizon, no props or people, only a faint soft contact shadow underneath. Deep forest green fine ripstop nylon with realistic subtle grid weave, sculpted minimalist front stash panel, charcoal stretch mesh bottle pocket, neatly secured compression straps and small matte black buckles, two tiny burnt-orange zipper pulls. Restrained branding: a small ivory fine single asymmetric mountain ridgeline embroidered above the words SUMMIT SUPPLY in small, widely spaced, light uppercase sans-serif letters centered on upper front panel. No other branding or text. Soft diffused studio light, natural seams and folds, clear edge detail, realistic high-end technical outdoor gear, sharp focus throughout. No border, headings, graphic overlays or watermark.
+```
+
+Ridgeline 28L Daypack sample, generated_images/exec-dc4daccb-273a-4c30-8413-abdd0b8166f6.png.
+
+## 77. Technical alpine styling
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+could you mimic arcteryx's product design and photography style?
+```
+
+Requested another sample. Reference: https://paragonsports.com/products/5354_1088625_1 (Arc'teryx Mantis 26).
+
+## 78. Ridgeline alternative
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Reimagine the supplied green Summit Supply Ridgeline 28L backpack as a premium technical alpine daypack, with design restraint and studio photography inspired by the Arc'teryx mountain equipment catalog. Retain Summit Supply identity. Create a new product photograph, square white seamless #ffffff. Dead straight on front elevation, level 85mm camera, perfectly centered upright, full pack occupies 78 percent of frame height with generous pure white breathing room on every side. No person, no text outside the pack. Slim sculpted tall silhouette with rounded shoulders, gently tapered base and concealed harness. Change the material to smooth densely woven matte very dark spruce green nylon, almost black with subtle green tonality, no visible grid. Simplify the front dramatically, a single uninterrupted sculpted main face with precisely curved darts rising from the bottom corners and a hidden short asymmetric waterproof zipper tucked into a diagonal seam high on the right. Low-profile tonal stretch woven side pockets and restrained black side compression tabs tucked in flush. No orange. Tiny black cord pulls, compact webbing handle. Very small off-white embroidered minimalist single thin ridgeline above tiny spaced uppercase SUMMIT SUPPLY centered high on the pack, about 17% of bag width. No other branding, no bird logo. Emphasize realistic fabric tension, subtle micro wrinkles, exact stitching, dark tonal contrast with soft broad light revealing construction, no visible floor, barely perceptible contact shadow. Premium clean isolated retail photography.
+```
+
+Alternative sample: generated_images/exec-07b9171d-19b3-48bc-ba74-56cce064820d.png
+
+## 79. Studio background and lighting
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+make the background and lighting closer to his
+```
+
+Reference attachment image(3).webp. Requested a lighting and backdrop adjustment.
+
+## 80. Warm studio sample
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Edit the first image, the dark spruce green Summit Supply Ridgeline backpack. Use the second image, the yellow backpack photograph, ONLY as a reference for the studio backdrop, light direction, shadows and framing. Preserve the first backpack exactly: its deep green color, shape, carry loop, side pockets, seams, diagonal zipper, and small ivory minimalist ridgeline SUMMIT SUPPLY logo. No yellow material, no other brand. Replace the white background with the reference's warm sand beige seamless matte cyclorama, approximately #D6C9B9, edge to edge with no border. Replicate its soft diffused directional studio lighting from upper camera left, subtle warm reflected light on the left face of the pack, naturally darker right side, and soft grounded contact shadow feathering out to camera right across a slightly lighter beige floor. No visible horizon. Maintain detail in dark fabric. Same centered head-on view as the reference with generous beige headroom, full product occupying roughly 70 percent of the frame height, about 10 percent floor below. Photorealistic premium outdoor catalog image. No extra items or text.
+```
+
+Artifact: revised Ridgeline studio sample in the design conversation.
+
+## 81. Catalog photography approval
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Approved warm sand studio styling for all 20 products. Supersedes the white backdrop.
+
+## 82. Backpacks
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a square high resolution 2 by 2 contact sheet of FOUR independent square Summit Supply product photographs, edge-to-edge at exact half width and half height, NO borders, NO gutters, NO lines, no captions, no typography except tiny actual branding. Each quadrant will be exported individually for a shop. Each product fully contained, center of each quarter at 25% or 75% coordinates. Leave at least 10% margin within each cell. Match the provided photograph's specific studio: warm light sand beige seamless matte background #d8c8b8 and floor without horizon throughout all quadrants, soft broad upper left light, faint shadow feathering to right at base of each product, dark details preserved. Precise photorealistic restrained technical alpine gear, no extra props, no humans, no scenery. Small minimalist single embroidered ivory mountain line emblem like reference on each item, extremely subtle. No other brand. Four different upright front-view backpacks. Upper left ONLY: duplicate the provided dark spruce minimalist Ridgeline 28L with diagonal zip. Upper right ONLY: muted burnt orange 45L hiking pack, compact top lid, dark compression straps, sleeping pad lash points, technical recycled nylon. Lower left ONLY: large tall graphite grey 65L expedition pack, structured frame, reinforced ballistic nylon, top lid and padded hip belt. Lower right ONLY: slim lightweight 18L pale mineral blue ripstop daypack with discreet vertical zipper pocket and top handle. Each distinct, all fully visible.
+```
+
+Artifact: generated_images/exec-c43af8c1-1fdc-42c7-812f-e442f0ad8805.png
+
+## 83. Camping
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a square high resolution 2 by 2 contact sheet of FOUR independent square Summit Supply product photographs, edge-to-edge at exact half width and half height, NO borders, NO gutters, NO lines, no captions, no typography except tiny actual branding. Each quadrant will be exported individually for a shop. Each product fully contained, center of each quarter at 25% or 75% coordinates. Leave at least 10% margin within each cell. Match the provided photograph's specific studio: warm light sand beige seamless matte background #d8c8b8 and floor without horizon throughout all quadrants, soft broad upper left light, faint shadow feathering to right at base of each product, dark details preserved. Precise photorealistic restrained technical alpine gear, no extra props, no humans, no scenery. Small minimalist single embroidered ivory mountain line emblem like reference on each item, extremely subtle. No other brand. Camping equipment only, no backpacks. Upper left ONLY: fully pitched, low, sage green 2-person dome tent with arched poles, two vestibules, dark mesh door half open, three-quarter view. Upper right ONLY: full length of a rust orange quilted hooded mummy sleeping bag with charcoal lining laid flat, photographed from above, hood up top and tapered footbox below. Lower left ONLY: full length olive green inflated rectangular sleeping mat, horizontal welded air baffles, angled slightly in perspective to see thickness, tiny valve. Lower right ONLY: low collapsible camp chair assembled with dark forest green sling seat and slim crossing black aluminum frame, three-quarter view. All bodies completely visible.
+```
+
+Artifact: generated_images/exec-8a5fefb2-0fac-4f15-814d-04bb3900d515.png
+
+## 84. Footwear
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a square high resolution 2 by 2 contact sheet of FOUR independent square Summit Supply product photographs, edge-to-edge at exact half width and half height, NO borders, NO gutters, NO lines, no captions, no typography except tiny actual branding. Each quadrant will be exported individually for a shop. Each product fully contained, center of each quarter at 25% or 75% coordinates. Leave at least 10% margin within each cell. Match the provided photograph's specific studio: warm light sand beige seamless matte background #d8c8b8 and floor without horizon throughout all quadrants, soft broad upper left light, faint shadow feathering to right at base of each product, dark details preserved. Precise photorealistic restrained technical alpine gear, no extra props, no humans, no scenery. Small minimalist single embroidered ivory mountain line emblem like reference on each item, extremely subtle. No other brand. Footwear catalog. No backpacks. One SINGLE shoe per quadrant, all in matching perfectly lateral profile with toes pointing LEFT and sole on floor, equal generous margins. Upper left ONLY: warm taupe suede mid-height hiking boot with dark rubber toe bumper, olive laces, chunky lug outsole. Upper right ONLY: low light limestone mesh trail running shoe, sculpted off-white midsole, subtle orange and sage details, technical tread. Lower left ONLY: black rubber outdoor hiking sandal with open toes, two deep teal polyester webbing straps plus heel strap, black adjustment buckles. Lower right ONLY: high-cut charcoal black waterproof alpine boot in dark leather with small burnt orange lace loops, thick protective rand and aggressive sole. No external brands.
+```
+
+Artifact: generated_images/exec-62016e1e-b92e-4f8f-94f2-2dc46d4d2629.png
+
+## 85. Apparel
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a square high resolution 2 by 2 contact sheet of FOUR independent square Summit Supply product photographs, edge-to-edge at exact half width and half height, NO borders, NO gutters, NO lines, no captions, no typography except tiny actual branding. Each quadrant will be exported individually for a shop. Each product fully contained, center of each quarter at 25% or 75% coordinates. Leave at least 10% margin within each cell. Match the provided photograph's specific studio: warm light sand beige seamless matte background #d8c8b8 and floor without horizon throughout all quadrants, soft broad upper left light, faint shadow feathering to right at base of each product, dark details preserved. Precise photorealistic restrained technical alpine gear, no extra props, no humans, no scenery. Small minimalist single embroidered ivory mountain line emblem like reference on each item, extremely subtle. No other brand. Apparel only. No bags. Four catalog ghost mannequin frontal product photographs, no persons, no hangers, realistic natural drape, each isolated centered fully visible, no clipping. Upper left ONLY: pine green textured recycled fleece full zip jacket with a short stand collar and small darker zip chest pocket. Upper right ONLY: striking ochre gold three-layer technical hooded waterproof rain shell with hood up, black water-resistant zips, articulated sleeves. Lower left ONLY: misty light blue short sleeve crew neck performance jersey T shirt with raglan seams. Lower right ONLY: full-length tapered dark charcoal technical stretch hiking pants, articulated knees and zip thigh pocket, front facing. Very small mountain line emblem on left chest or thigh.
+```
+
+Artifact: generated_images/exec-d3801467-575b-4af8-b574-9fca3d0a72d0.png
+
+## 86. Accessories
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a square high resolution 2 by 2 contact sheet of FOUR independent square Summit Supply product photographs, edge-to-edge at exact half width and half height, NO borders, NO gutters, NO lines, no captions, no typography except tiny actual branding. Each quadrant will be exported individually for a shop. Each product fully contained, center of each quarter at 25% or 75% coordinates. Leave at least 10% margin within each cell. Match the provided photograph's specific studio: warm light sand beige seamless matte background #d8c8b8 and floor without horizon throughout all quadrants, soft broad upper left light, faint shadow feathering to right at base of each product, dark details preserved. Precise photorealistic restrained technical alpine gear, no extra props, no humans, no scenery. Small minimalist single embroidered ivory mountain line emblem like reference on each item, extremely subtle. No other brand. Accessories only, no backpacks. Upper left ONLY: one upright cylindrical brushed stainless steel insulated water bottle with matte black screw top and carry loop. Upper right ONLY: one compact charcoal rechargeable LED headlamp with a dark burnt orange woven elastic headband arranged neatly in an oval behind it, three-quarter view. Lower left ONLY: one matching PAIR of fully visible telescoping aluminum trekking poles, cork grips at top, black wrist loops and carbide tips at bottom, parallel with slight diagonal lean, fully inside the lower left tile. Lower right ONLY: one matching pair of heathered forest green merino hiking crew socks, overlapping neatly in side view, darker reinforced heel and toe, ribbed cuffs, small ivory ridgeline knit motif.
+```
+
+Artifact: generated_images/exec-1394a39e-f7a6-4177-ba1f-09a02c2364b3.png
+
+## 87. Sleeping bag correction
+
+Alexander Theis · Image generation via Codex · December 12, 2026
+
+```text
+Create a single square product catalog photograph of the rust orange hooded mummy sleeping bag from the upper right of the second image. Show only that single sleeping bag. Use the first image as the reference for lighting and backdrop, warm light beige seamless studio, soft upper left light. Lay the sleeping bag straight vertically, hood at top, black lining, tapered foot end at bottom, top-down photography. Precisely ONE tiny ivory ridgeline embroidery on the chest. No repeated logos, no text. Show the entire bag with 8% air above and below in frame. No other items.
+```
+
+Artifact: generated_images/exec-8fdfb82d-b9b9-4c60-9ba7-1f19649b0284.png
+
+
+## 88. Catalog and inventory implementation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Approved responsive product grid and inventory API including size-aware quick add. See docs/verification.md for results.
+
+## 89. Catalog design feedback
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+looks good
+```
+
+## 90. Checkout design review
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+sure
+```
+
+## 91. Checkout layout approval
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+this is fine
+```
+
+## 92. Confirmation page design feedback
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+looks good
+```
+
+## 93. Checkout implementation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+## 94. Git checkpoint
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+should we make a commit first?
+```
