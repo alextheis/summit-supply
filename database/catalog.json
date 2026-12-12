@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "name": "Ridgeline 28L Daypack",
+    "category": "Backpacks",
+    "price_cents": 8999,
+    "description": "A ventilated back panel keeps day hikes comfortable.",
+    "specifications": {
+      "Material": "Ripstop nylon",
+      "Weight": "820 g"
+    },
+    "image_path": "/products/1.webp",
+    "featured_rank": 1,
+    "stock": {
+      "DEFAULT": 18
+    }
+  },
+  {
+    "id": 2,
+    "name": "Summit 45L Hiking Pack",
+    "category": "Backpacks",
+    "price_cents": 14999,
+    "description": "Lash points keep a sleeping pad outside the main compartment.",
+    "specifications": {
+      "Material": "Recycled nylon",
+      "Weight": "1.3 kg"
+    },
+    "image_path": "/products/2.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 9
+    }
+  },
+  {
+    "id": 3,
+    "name": "Expedition 65L Pack",
+    "category": "Backpacks",
+    "price_cents": 22999,
+    "description": "An adjustable frame distributes multi-day loads across your hips.",
+    "specifications": {
+      "Material": "Ballistic nylon",
+      "Weight": "2.1 kg"
+    },
+    "image_path": "/products/3.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 2
+    }
+  },
+  {
+    "id": 4,
+    "name": "Trailhead 18L Daypack",
+    "category": "Backpacks",
+    "price_cents": 5999,
+    "description": "A slim pack with a dedicated hydration sleeve for quick outings.",
+    "specifications": {
+      "Material": "Ripstop nylon",
+      "Weight": "460 g"
+    },
+    "image_path": "/products/4.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 24
+    }
+  },
+  {
+    "id": 5,
+    "name": "Alpine 2-Person Tent",
+    "category": "Camping",
+    "price_cents": 29999,
+    "description": "Two vestibules shelter gear while mesh panels vent the interior.",
+    "specifications": {
+      "Material": "Silicone-coated nylon",
+      "Weight": "2.2 kg"
+    },
+    "image_path": "/products/5.webp",
+    "featured_rank": 2,
+    "stock": {
+      "DEFAULT": 4
+    }
+  },
+  {
+    "id": 6,
+    "name": "Basecamp Sleeping Bag",
+    "category": "Camping",
+    "price_cents": 12999,
+    "description": "A contoured hood and insulated draft tube retain heat on cold nights.",
+    "specifications": {
+      "Material": "Synthetic fill",
+      "Weight": "1.4 kg"
+    },
+    "image_path": "/products/6.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 12
+    }
+  },
+  {
+    "id": 7,
+    "name": "Horizon Sleeping Pad",
+    "category": "Camping",
+    "price_cents": 7999,
+    "description": "Welded air chambers cushion uneven ground and pack flat.",
+    "specifications": {
+      "Material": "TPU-coated nylon",
+      "Weight": "510 g"
+    },
+    "image_path": "/products/7.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 0
+    }
+  },
+  {
+    "id": 8,
+    "name": "Timberline Camp Chair",
+    "category": "Camping",
+    "price_cents": 4999,
+    "description": "A collapsible frame fits into a compact carry bag.",
+    "specifications": {
+      "Material": "Aluminum and polyester",
+      "Weight": "970 g"
+    },
+    "image_path": "/products/8.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 16
+    }
+  },
+  {
+    "id": 9,
+    "name": "Traverse Hiking Boots",
+    "category": "Footwear",
+    "price_cents": 15999,
+    "description": "A supportive midsole and deep lugs stabilize rocky descents.",
+    "specifications": {
+      "Material": "Suede and rubber",
+      "Weight": "930 g per pair"
+    },
+    "image_path": "/products/9.webp",
+    "featured_rank": null,
+    "stock": {
+      "7": 2,
+      "8": 4,
+      "9": 5,
+      "10": 3,
+      "11": 0
+    }
+  },
+  {
+    "id": 10,
+    "name": "Ridge Trail Runners",
+    "category": "Footwear",
+    "price_cents": 11999,
+    "description": "Breathable uppers and flexible soles adapt to fast trail days.",
+    "specifications": {
+      "Material": "Engineered mesh",
+      "Weight": "550 g per pair"
+    },
+    "image_path": "/products/10.webp",
+    "featured_rank": 3,
+    "stock": {
+      "7": 3,
+      "8": 6,
+      "9": 7,
+      "10": 4,
+      "11": 2
+    }
+  },
+  {
+    "id": 11,
+    "name": "Canyon Hiking Sandals",
+    "category": "Footwear",
+    "price_cents": 6999,
+    "description": "Adjustable webbing and quick-draining footbeds suit stream crossings.",
+    "specifications": {
+      "Material": "Polyester and rubber",
+      "Weight": "480 g per pair"
+    },
+    "image_path": "/products/11.webp",
+    "featured_rank": null,
+    "stock": {
+      "7": 0,
+      "8": 3,
+      "9": 4,
+      "10": 2,
+      "11": 1
+    }
+  },
+  {
+    "id": 12,
+    "name": "Glacier Waterproof Boots",
+    "category": "Footwear",
+    "price_cents": 18999,
+    "description": "A waterproof liner and insulated ankle collar protect against slush.",
+    "specifications": {
+      "Material": "Leather and membrane",
+      "Weight": "1.2 kg per pair"
+    },
+    "image_path": "/products/12.webp",
+    "featured_rank": null,
+    "stock": {
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    }
+  },
+  {
+    "id": 13,
+    "name": "Alpine Fleece Jacket",
+    "category": "Apparel",
+    "price_cents": 8999,
+    "description": "A brushed interior traps warmth under a rain shell.",
+    "specifications": {
+      "Material": "Recycled fleece",
+      "Weight": "355 g"
+    },
+    "image_path": "/products/13.webp",
+    "featured_rank": 4,
+    "stock": {
+      "S": 4,
+      "M": 1,
+      "L": 6,
+      "XL": 0
+    }
+  },
+  {
+    "id": 14,
+    "name": "Summit Rain Shell",
+    "category": "Apparel",
+    "price_cents": 14999,
+    "description": "Sealed seams and an adjustable hood shed driving rain.",
+    "specifications": {
+      "Material": "Three-layer nylon",
+      "Weight": "310 g"
+    },
+    "image_path": "/products/14.webp",
+    "featured_rank": null,
+    "stock": {
+      "S": 0,
+      "M": 1,
+      "L": 2,
+      "XL": 0
+    }
+  },
+  {
+    "id": 15,
+    "name": "Trail Performance Shirt",
+    "category": "Apparel",
+    "price_cents": 3499,
+    "description": "A quick-drying knit moves moisture away on steep climbs.",
+    "specifications": {
+      "Material": "Polyester jersey",
+      "Weight": "140 g"
+    },
+    "image_path": "/products/15.webp",
+    "featured_rank": null,
+    "stock": {
+      "S": 6,
+      "M": 10,
+      "L": 8,
+      "XL": 4
+    }
+  },
+  {
+    "id": 16,
+    "name": "Ridgeline Hiking Pants",
+    "category": "Apparel",
+    "price_cents": 7499,
+    "description": "Articulated knees and stretch fabric allow long scrambling strides.",
+    "specifications": {
+      "Material": "Nylon and elastane",
+      "Weight": "390 g"
+    },
+    "image_path": "/products/16.webp",
+    "featured_rank": null,
+    "stock": {
+      "S": 2,
+      "M": 5,
+      "L": 4,
+      "XL": 1
+    }
+  },
+  {
+    "id": 17,
+    "name": "Stainless Steel Water Bottle",
+    "category": "Accessories",
+    "price_cents": 2499,
+    "description": "Double-wall insulation keeps water cool during long approaches.",
+    "specifications": {
+      "Material": "Stainless steel",
+      "Weight": "360 g"
+    },
+    "image_path": "/products/17.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 35
+    }
+  },
+  {
+    "id": 18,
+    "name": "Rechargeable Headlamp",
+    "category": "Accessories",
+    "price_cents": 3999,
+    "description": "A rechargeable lamp with a red-light setting for reading in camp.",
+    "specifications": {
+      "Material": "Polycarbonate",
+      "Weight": "84 g"
+    },
+    "image_path": "/products/18.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 1
+    }
+  },
+  {
+    "id": 19,
+    "name": "Trekking Poles",
+    "category": "Accessories",
+    "price_cents": 6499,
+    "description": "Adjustable shafts and cork grips steady uneven descents.",
+    "specifications": {
+      "Material": "Aluminum and cork",
+      "Weight": "490 g per pair"
+    },
+    "image_path": "/products/19.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 14
+    }
+  },
+  {
+    "id": 20,
+    "name": "Merino Wool Socks",
+    "category": "Accessories",
+    "price_cents": 1500,
+    "description": "Cushioned heels and seamless toes help on long walks.",
+    "specifications": {
+      "Material": "Merino blend",
+      "Weight": "65 g per pair"
+    },
+    "image_path": "/products/20.webp",
+    "featured_rank": null,
+    "stock": {
+      "DEFAULT": 50
+    }
+  }
+]
