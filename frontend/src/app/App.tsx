@@ -1,3 +1,4 @@
+import { Home } from '../pages/Home'
 import { Checkout } from '../features/checkout/Checkout'
 import {
   Link,
@@ -14,6 +15,27 @@ import { CartProvider, Cart, useCart } from '../features/cart/Cart'
 import { Catalog } from '../features/catalog/Catalog'
 import { Details } from '../features/product/Product'
 
+function Brand() {
+  return (
+    <Link to="/" aria-label="Summit Supply home" className="brand">
+      <svg viewBox="0 0 310 98" aria-hidden="true" fill="currentColor">
+        <path d="M1 61 Q35 54 80 35 C87 32 99 42 108 38 L175 2 Q180 -1 185 3 L211 27 C217 32 226 21 233 26 Q268 48 309 57 Q267 53 231 30 C226 27 217 38 208 30 L182 7 Q180 5 177 7 L110 42 C100 46 88 36 81 39 Q36 57 1 61Z" />
+        <text
+          x="3"
+          y="94"
+          textLength="304"
+          lengthAdjust="spacing"
+          fontFamily="Arial, sans-serif"
+          fontSize="23"
+          fontWeight="400"
+        >
+          SUMMIT SUPPLY
+        </text>
+      </svg>
+    </Link>
+  )
+}
+
 function Header() {
   const { count, setOpen } = useCart()
   return (
@@ -21,22 +43,7 @@ function Header() {
       <div className="shipping">Free standard shipping on orders $100+</div>
       <header>
         <div className="wrap mast">
-          <Link to="/" aria-label="Summit Supply home" className="brand">
-            <svg viewBox="0 0 310 98" aria-hidden="true" fill="currentColor">
-              <path d="M1 61 Q35 54 80 35 C87 32 99 42 108 38 L175 2 Q180 -1 185 3 L211 27 C217 32 226 21 233 26 Q268 48 309 57 Q267 53 231 30 C226 27 217 38 208 30 L182 7 Q180 5 177 7 L110 42 C100 46 88 36 81 39 Q36 57 1 61Z" />
-              <text
-                x="3"
-                y="94"
-                textLength="304"
-                lengthAdjust="spacing"
-                fontFamily="Arial, sans-serif"
-                fontSize="23"
-                fontWeight="400"
-              >
-                SUMMIT SUPPLY
-              </text>
-            </svg>
-          </Link>
+          <Brand />
           <nav>
             <NavLink to="/">Home</NavLink>
             <NavLink to="/shop">Shop</NavLink>
@@ -79,17 +86,19 @@ function Missing() {
 
 export function App() {
   const { products, status, refresh } = useInventory()
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
   useEffect(() => {
-    document.documentElement.scrollTop = 0
-  }, [pathname])
+    const anchor = hash && document.getElementById(hash.slice(1))
+    if (anchor) anchor.scrollIntoView()
+    else document.documentElement.scrollTop = 0
+  }, [pathname, hash, status])
   const catalog = <Catalog products={products} />
   return (
     <CartProvider products={products}>
       <div className={pathname === '/checkout' ? 'checkout-head' : undefined}>
         <Header />
       </div>
-      <main className="wrap">
+      <main className={pathname === '/' && status === 'ready' ? 'store-home' : 'wrap'}>
         {status === 'loading' ? (
           <div className="gear pt-10" aria-label="Loading inventory">
             {Array.from({ length: 8 }, (_, i) => (
@@ -105,7 +114,7 @@ export function App() {
           </section>
         ) : (
           <Routes>
-            <Route path="/" element={catalog} />
+            <Route path="/" element={<Home products={products} />} />
             <Route path="/shop" element={catalog} />
             <Route path="/shop/:id" element={<ProductRoute products={products} />} />
             <Route path="/checkout" element={<Checkout refresh={refresh} />} />
@@ -127,6 +136,21 @@ export function App() {
               element={
                 <>
                   <h1>Contact us</h1>
+                  <section className="my-8" id="shipping">
+                    <h2>Shipping</h2>
+                    <p>
+                      US standard shipping takes five business days and costs $7, or is free on
+                      orders of $100 or more. Express takes two business days and costs $15.
+                      Counting starts the next day and excludes weekends only.
+                    </p>
+                  </section>
+                  <section className="my-8" id="sizing">
+                    <h2>Sizing</h2>
+                    <p>
+                      Select a size on the product page to check availability. Apparel and footwear
+                      stock is tracked separately for each size.
+                    </p>
+                  </section>
                   <p>
                     Summit Supply is a demonstration store. Customer support is not yet available.
                   </p>
@@ -137,12 +161,26 @@ export function App() {
           </Routes>
         )}
       </main>
-      <footer>
-        <div className="wrap row">
-          <span>Summit Supply · Fictional retailer</span>
-          <Link to="/contact">Customer support</Link>
-        </div>
-      </footer>
+      {pathname === '/' ? (
+        <footer className="home-footer">
+          <div className="wrap">
+            <Brand />
+            <div>
+              <Link to="/shop">Shop</Link>
+              <Link to="/about">About Us</Link>
+              <Link to="/contact">Contact Us</Link>
+            </div>
+            <small>© 2026 Summit Supply · Fictional retailer</small>
+          </div>
+        </footer>
+      ) : (
+        <footer>
+          <div className="wrap row">
+            <span>Summit Supply · Fictional retailer</span>
+            <Link to="/contact">Customer support</Link>
+          </div>
+        </footer>
+      )}
     </CartProvider>
   )
 }

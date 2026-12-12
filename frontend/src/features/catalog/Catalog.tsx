@@ -4,6 +4,8 @@ import type {Product} from '../../api/inventory'
 import {Card} from '../product/Product'
 import {Drawer} from '../../components/ui/Drawer'
 
+const winterGear = new Set([12,13,14,20])
+
 export function selectProducts(products:Product[],params:URLSearchParams){
   const term=(params.get('q')??'').trim().toLowerCase()
   const categories=params.getAll('category')
@@ -13,6 +15,7 @@ export function selectProducts(products:Product[],params:URLSearchParams){
   const max=params.get('max')?Math.round(Number(params.get('max'))*100):Infinity
   return products.filter(p=>
     (p.name+' '+p.description).toLowerCase().includes(term)
+    && (params.get('collection')!=='winter'||winterGear.has(p.id))
     && (!categories.length||categories.includes(p.category))
     && p.price_cents>=min&&p.price_cents<=max
     && stock(p)>=(params.has('available')?1:0)
@@ -51,7 +54,7 @@ export function Catalog({products}:{products:Product[]}){
   </div>
   return <>
     <div className="intro">
-      <h1>All gear <sup>{items.length}</sup></h1>
+      <h1>{params.get('collection')==='winter'?'Winter gear':'All gear'} <sup>{items.length}</sup></h1>
       <label className="search">
         <svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" strokeWidth="1.6"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
         <input type="search" aria-label="Search gear" placeholder="Search gear" value={params.get('q')??''} onChange={e=>change('q',e.target.value)}/>
@@ -71,7 +74,7 @@ export function Catalog({products}:{products:Product[]}){
     </div>
     {tags.length>0&&<div className="tags">
       {tags.map(([k,v])=><button key={k+v} onClick={()=>change(k,k==='category'?v:'')}>
-        {k==='available'?'In stock only':k==='min'?'Min $'+v:k==='max'?'Max $'+v:k==='size'?'Size '+v:v} ×
+        {k==='collection'?'Winter gear':k==='available'?'In stock only':k==='min'?'Min $'+v:k==='max'?'Max $'+v:k==='size'?'Size '+v:v} ×
       </button>)}<button className="under" onClick={()=>setParams({})}>Clear all filters</button>
     </div>}
     <span className="sr-only" role="status">{items.length} products</span>

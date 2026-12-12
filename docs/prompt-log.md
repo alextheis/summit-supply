@@ -998,3 +998,262 @@ Alexander Theis · Codex · December 12, 2026
 ```text
 should we make a commit first?
 ```
+
+## 95. Local commit results
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git add services/inventory frontend/public frontend/index.html frontend/package\*.json frontend/src/features/cart frontend/src/features/catalog frontend/src/features/product frontend/src/components frontend/src/api/inventory.ts frontend/src/api/orders.ts frontend/src/style.css frontend/tests/e2e/catalog.spec.ts tests/integration/test_inventory.py tests/test_photography.py docs/assets.md docs/design.md
+
+git commit -m "feat: implement inventory API, product catalog and persistent shopping cart"
+
+[main 8b20353] feat: implement inventory API, product catalog and persistent shopping cart
+
+ 41 files changed, 1053 insertions(+)
+
+ create mode 100644 docs/assets.md
+
+ create mode 100644 docs/design.md
+
+ create mode 100644 frontend/public/licenses/inter.txt
+
+ create mode 100644 frontend/public/licenses/manrope.txt
+
+ create mode 100644 frontend/public/products/1.webp
+
+ create mode 100644 frontend/public/products/10.webp
+
+ create mode 100644 frontend/public/products/11.webp
+
+ create mode 100644 frontend/public/products/12.webp
+
+ create mode 100644 frontend/public/products/13.webp
+
+ create mode 100644 frontend/public/products/14.webp
+
+ create mode 100644 frontend/public/products/15.webp
+
+ create mode 100644 frontend/public/products/16.webp
+
+ create mode 100644 frontend/public/products/17.webp
+
+ create mode 100644 frontend/public/products/18.webp
+
+ create mode 100644 frontend/public/products/19.webp
+
+ create mode 100644 frontend/public/products/2.webp
+
+ create mode 100644 frontend/public/products/20.webp
+
+ create mode 100644 frontend/public/products/3.webp
+
+ create mode 100644 frontend/public/products/4.webp
+
+ create mode 100644 frontend/public/products/5.webp
+
+ create mode 100644 frontend/public/products/6.webp
+
+ create mode 100644 frontend/public/products/7.webp
+
+ create mode 100644 frontend/public/products/8.webp
+
+ create mode 100644 frontend/public/products/9.webp
+
+ create mode 100644 frontend/public/ridgeline.svg
+
+ create mode 100644 frontend/src/api/inventory.ts
+
+ create mode 100644 frontend/src/api/orders.ts
+
+ create mode 100644 frontend/src/components/ui/Drawer.tsx
+
+ create mode 100644 frontend/src/features/cart/Cart.tsx
+
+ create mode 100644 frontend/src/features/cart/cart.test.tsx
+
+ create mode 100644 frontend/src/features/catalog/Catalog.tsx
+
+ create mode 100644 frontend/src/features/product/Product.tsx
+
+ create mode 100644 frontend/tests/e2e/catalog.spec.ts
+
+ create mode 100644 services/inventory/products.py
+
+ create mode 100644 tests/integration/test_inventory.py
+
+ create mode 100644 tests/test_photography.py
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git add services/orders frontend scripts tests docs specs README.md
+
+git commit -m "feat: implement multi-step checkout, transactional order processing and confirmation receipts"
+
+[main dd5ef4b] feat: implement multi-step checkout, transactional order processing and confirmation receipts
+
+ 22 files changed, 1950 insertions(+), 51 deletions(-)
+
+ create mode 100644 frontend/playwright.config.ts
+
+ create mode 100644 frontend/src/features/checkout/Checkout.test.tsx
+
+ create mode 100644 frontend/src/features/checkout/Checkout.tsx
+
+ create mode 100644 frontend/src/features/checkout/checkout.css
+
+ create mode 100644 frontend/src/features/confirmation/Receipt.tsx
+
+ create mode 100644 frontend/tests/e2e/checkout.spec.ts
+
+ create mode 100644 scripts/browser_store.py
+
+ create mode 100644 services/orders/checkout.py
+
+ create mode 100644 services/orders/pricing.py
+
+ create mode 100644 services/orders/schemas.py
+
+ create mode 100644 services/orders/test_pricing.py
+
+ create mode 100644 tests/integration/test_orders.py
+
+ create mode 100644 tests/integration/test_persistence.py
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git log --oneline
+
+git status
+
+dd5ef4b (**HEAD** -> **main**) feat: implement multi-step checkout, transactional order processing and confirmation receipts
+8b20353 feat: implement inventory API, product catalog and persistent shopping cart
+8cd78ed feat: initialize application foundation, database and development tooling
+6fc0aad docs: establish approved specifications and technical plan
+
+On branch main
+
+Untracked files:
+
+  (use "git add \<file>..." to include in what will be committed)
+
+&#x9;generated_images/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+## 96. Homepage hero comparison
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+lets see a and c
+```
+
+## 97. Homepage hero selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+misty mountain
+```
+
+## 98. Homepage headline selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+A
+```
+
+## 99. Shop by Category photography
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+b
+```
+
+## 100. Category layout selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+a
+```
+
+## 101. Seasonal collection banner
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+A
+```
+
+## 102. Our Mission layout
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+C
+```
+
+## 103. Mission statement selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+a
+```
+
+## 104. Homepage footer selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+a
+```
+
+## 105. Mission section layout revision
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+can we get a split layout with a different picture for out mission section
+```
+
+## 106. Mission photograph discussion
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+what if i found a picture on the internet
+```
+
+## 107. Image-only message
+
+Alexander Theis · Codex · December 12, 2026
+
+Attachment: suzanne-rushton-hBXaUFCsDgY-unsplash.webp
+
+## 108. Retain the hero and winter banner
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+we can keep the other two
+```
+
+## 109. Homepage implementation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+## 110. Homepage feedback
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+looks great
+```

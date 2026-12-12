@@ -33,3 +33,7 @@ The persistence test closed and reopened both FastAPI application lifespans agai
 In-app browser checks against disposable data exercised a declined 0002 attempt, retry with 4242, a $96.99 confirmation and refresh without a displayed receipt. An initial 390 px check measured 420 px document width. After separating checkout and product styles and restarting Vite, shipping and confirmation both measured 390 px. At 1280 px shipping used two columns.
 
 Standalone Playwright could not start Chromium because macOS denied Mach port registration in this environment. No browser suite pass is claimed. Print preview, actual PDF output and browser automation remain pending. These checks are automated observations, not student review findings.
+
+## US4 homepage checkpoint, December 12, 2026
+
+Home.test.tsx first failed because the page was absent. After implementation, manage.py test passed 36 Python tests (one warning) and 5 Vitest tests. Ruff and the production build passed. The in-app browser measured 390 and 1440 px document widths at the matching viewports. Mobile category rows contained two, two and one tile, and desktop displayed five in one row. The desktop loaded all 12 homepage images. The winter link showed four gear items. The mobile fleece drawer disabled XL and required size selection. The mission link opened /about. Playwright discovered both new homepage scenarios with --list. They have not run in standalone Chromium. Full About and Contact acceptance checks remain pending.

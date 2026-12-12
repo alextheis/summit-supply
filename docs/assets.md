@@ -24,3 +24,14 @@ AI-generated studio imagery for the fictional catalog. Prompt numbers refer to [
 | Rechargeable Headlamp | /products/18.webp | 86 | 623 × 623 |
 | Trekking Poles | /products/19.webp | 86 | 623 × 623 |
 | Merino Wool Socks | /products/20.webp | 86 | 623 × 623 |
+
+## Our Mission
+
+[A stream running through a lush green forest](https://unsplash.com/photos/a-stream-running-through-a-lush-green-forest-hBXaUFCsDgY) by Suzanne Rushton on Unsplash. [Unsplash License](https://unsplash.com/license). The user supplied the WebP at prompt 107. Stored unchanged at `frontend/public/landscapes/mission-forest.webp`. Keep the stream in the lower half of the responsive crop.
+
+## Homepage banners
+
+Both photos were downloaded from Unsplash as 2400-pixel-wide WebP files under the [Unsplash License](https://unsplash.com/license). Local files in frontend/public/landscapes use responsive CSS framing. No external image requests are required.
+
+- [Misty mountains covered in evergreen trees and fog](https://unsplash.com/photos/misty-mountains-covered-in-evergreen-trees-and-fog-nE2RFpQxE4g) by Shana Van Roosbroek, misty-mountains.webp.
+- [Snowy mountain peaks illuminated by golden sunrise light](https://unsplash.com/photos/snowy-mountain-peaks-illuminated-by-golden-sunrise-light-at-sunrise-T2Og9izFeKc) by Antonio Sharaliev, winter.webp.

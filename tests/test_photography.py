@@ -13,3 +13,10 @@ def test_all_catalog_photos_are_distinct_local_webp_files():
         assert photo[:4] == b"RIFF" and photo[8:12] == b"WEBP"
         photos.add(photo)
     assert len(photos) == len(catalog) == 20
+
+
+def test_home_landscapes_are_local_webp_files():
+    folder = Path(__file__).resolve().parents[1] / "frontend/public/landscapes"
+    for name in ["misty-mountains", "winter", "mission-forest"]:
+        photo = (folder / f"{name}.webp").read_bytes()
+        assert photo[:4] == b"RIFF" and photo[8:12] == b"WEBP"
