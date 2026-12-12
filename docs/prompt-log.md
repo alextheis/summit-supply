@@ -1257,3 +1257,129 @@ Alexander Theis · Codex · December 12, 2026
 ```text
 looks great
 ```
+
+## 111. Transition to About Us
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+good to go
+```
+
+## 112. About Us founding story
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+b
+```
+
+## 113. About Us hero selection
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+## 114. Leadership portrait style
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+c
+```
+
+## 115. Founder requirement
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+do i need to be the founder?
+```
+
+## 116. Fictional leadership team
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+we can do that then
+```
+
+Recorded the fictional leadership roster in docs/design.md for FR-20.
+
+## 117. Leadership biography style
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+b
+```
+
+Selected professional backgrounds paired with personal outdoor interests. Draft profiles for FR-20 appear in docs/design.md.
+
+## 118. Core values
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Interpreted as selecting the proposed set with Innovation. See docs/design.md for FR-20.
+
+## 119. About Us editorial layout
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+A
+```
+
+Selected the editorial layout for FR-20. See docs/design.md for the preview direction.
+
+## 120. About Us layout revision
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+B
+```
+
+Requested a change from the editorial preview. Clarified in prompt 121.
+
+## 121. Minimalist layout confirmation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Confirmed the minimalist About Us layout for FR-20. See docs/design.md.
+
+## 122. Minimalist About Us implementation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+yes
+```
+
+Approved the minimalist preview for implementation under FR-20.
+
+### Image generation prompt for 122
+
+```text
+Use only the four fictional executive faces from the reference website mockup. Produce a square photographic contact sheet, EXACTLY 2 by 2 equal square headshots touching edge-to-edge, divisions precisely at 50 percent, no gaps, no frames, NO text, no circles, no graphics or layout elements. This will be sliced into four individual website portraits. Each quadrant contains one professional photorealistic studio head and shoulders portrait with the whole head centered, hair fully included with 12 percent space above the hair, soft natural diffused light on a warm cream seamless backdrop. Top left: Ethan, wavy dark brown hair and short full beard, late 30s, calm smile in deep forest green technical shell. Top right: Claire, early 40s with freckles, reddish hair loosely tied back and oat fleece, slight smile. Bottom left: Marcus, Black man early 40s, short hair and trimmed beard, charcoal zip jacket. Bottom right: Maya, East Asian woman late 30s, dark hair tied back, rust orange rain jacket. Preserve realistic skin texture, welcoming expressions, consistent scale, no logos, no names. Only four photographs.
+```
+
+## 123. About Us feedback
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+looks good
+```
+
+Approved the minimalist About Us page implemented for FR-20.

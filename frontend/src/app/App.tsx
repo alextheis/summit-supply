@@ -1,3 +1,4 @@
+import { About } from '../pages/About'
 import { Home } from '../pages/Home'
 import { Checkout } from '../features/checkout/Checkout'
 import {
@@ -92,20 +93,25 @@ export function App() {
     if (anchor) anchor.scrollIntoView()
     else document.documentElement.scrollTop = 0
   }, [pathname, hash, status])
+  const isAbout = pathname.replace(/\/+$/, '').toLowerCase() === '/about'
   const catalog = <Catalog products={products} />
   return (
     <CartProvider products={products}>
       <div className={pathname === '/checkout' ? 'checkout-head' : undefined}>
         <Header />
       </div>
-      <main className={pathname === '/' && status === 'ready' ? 'store-home' : 'wrap'}>
-        {status === 'loading' ? (
+      <main
+        className={
+          isAbout ? 'about-page' : pathname === '/' && status === 'ready' ? 'store-home' : 'wrap'
+        }
+      >
+        {!isAbout && status === 'loading' ? (
           <div className="gear pt-10" aria-label="Loading inventory">
             {Array.from({ length: 8 }, (_, i) => (
               <div key={i} className="photo animate-pulse" />
             ))}
           </div>
-        ) : status === 'error' && !(pathname === '/checkout' && products.length) ? (
+        ) : !isAbout && status === 'error' && !(pathname === '/checkout' && products.length) ? (
           <section role="alert" className="my-16">
             <h2>Inventory is temporarily unavailable.</h2>
             <button className="under" onClick={refresh}>
@@ -119,18 +125,7 @@ export function App() {
             <Route path="/shop/:id" element={<ProductRoute products={products} />} />
             <Route path="/checkout" element={<Checkout refresh={refresh} />} />
             <Route path="/cart" element={<Cart />} />
-            <Route
-              path="/about"
-              element={
-                <>
-                  <h1>About Summit Supply</h1>
-                  <p>
-                    We’re a fictional outdoor retailer built around one goal: helping hikers and
-                    campers find dependable equipment for their next trip.
-                  </p>
-                </>
-              }
-            />
+            <Route path="/about" element={<About />} />
             <Route
               path="/contact"
               element={
@@ -161,7 +156,7 @@ export function App() {
           </Routes>
         )}
       </main>
-      {pathname === '/' ? (
+      {isAbout || pathname === '/' ? (
         <footer className="home-footer">
           <div className="wrap">
             <Brand />

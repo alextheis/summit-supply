@@ -35,3 +35,9 @@ Both photos were downloaded from Unsplash as 2400-pixel-wide WebP files under th
 
 - [Misty mountains covered in evergreen trees and fog](https://unsplash.com/photos/misty-mountains-covered-in-evergreen-trees-and-fog-nE2RFpQxE4g) by Shana Van Roosbroek, misty-mountains.webp.
 - [Snowy mountain peaks illuminated by golden sunrise light](https://unsplash.com/photos/snowy-mountain-peaks-illuminated-by-golden-sunrise-light-at-sunrise-T2Og9izFeKc) by Antonio Sharaliev, winter.webp.
+
+## About Us (FR-20)
+
+The hero uses [Climbers traverse a snowy mountain ridge](https://unsplash.com/photos/climbers-traverse-a-snowy-mountain-ridge-f_mOprcO57w) by Andris Gangis under the [Unsplash License](https://unsplash.com/license). The French Alps photograph is stored in frontend/src/assets/brand/ridge.webp. The fictional company's origin is Boulder, Colorado.
+
+The four fictional portraits were generated together using the approved layout as a visual reference. The exact generation prompt follows entry 122 in docs/prompt-log.md. Each quadrant was exported as a separate 480 × 480 WebP in frontend/src/assets/brand. Ethan and Claire occupy the upper row, Marcus and Maya the lower row. The four values use original inline SVGs in About.tsx.

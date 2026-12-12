@@ -84,8 +84,8 @@ Verify navigation and simulated support without outbound messages or stored form
 
 - [x] T047a [US4] Implement FR-19 homepage and responsive navigation in frontend/src/pages/Home.tsx and frontend/src/app/App.tsx. Use local photos from frontend/public/landscapes and document them in docs/assets.md. See frontend/src/pages/Home.test.tsx and docs/verification.md for checks.
 - [ ] T045 [P] [US4] Exercise US4, footer links, FAQs, form validation and no transmission in frontend/tests/e2e/store.spec.ts.
-- [ ] T046 [US4] Source licensed landscape photos and generate fictional leader portraits in frontend/src/assets/brand/. Record sources and verbatim prompts in docs/assets.md and docs/prompt-log.md.
-- [ ] T047 [US4] Build frontend/src/pages/Home.tsx with current featured inventory and category links and frontend/src/pages/About.tsx per FR-19–20.
+- [x] T046 [US4] Source licensed landscape photos and generate fictional leader portraits in frontend/src/assets/brand/. Record sources and verbatim prompts in docs/assets.md and docs/prompt-log.md.
+- [x] T047 [US4] Build frontend/src/pages/Home.tsx with current featured inventory and category links and frontend/src/pages/About.tsx per FR-19–20.
 - [ ] T048 [US4] Build support and simulated form in frontend/src/features/contact/Contact.tsx and connect all routes in frontend/src/app/App.tsx.
 
 ## 8. Verification and handoff

@@ -71,3 +71,63 @@ Replace the full-width mission overlay from prompt 102 with a split layout and a
 ## Homepage photography (prompt 108)
 
 Keep the misty mountain hero and snowy alpine winter banner from the approved visual direction. Use Suzanne Rushton’s forest stream photograph for the split Our Mission section.
+
+## About Us founding story (prompt 112)
+
+Use option B. Engineers and experienced mountaineers founded the fictional Summit Supply to develop high-performance gear for demanding environments. Keep the story consistent with the homepage mission and clearly identify the business as fictional.
+
+## About Us hero (prompt 113)
+
+Use the headline “Born in the Mountains.” over a full-width photograph of mountaineers traversing a snowy ridge. This replaces the draft About Us headline “Built for the Journey.”
+
+## Leadership portrait style (prompt 114)
+
+Use editorial studio portraits with cream backgrounds and technical outdoor apparel for all four fictional leaders. Match the soft lighting of the catalog photography.
+
+## Fictional leadership team (prompt 116)
+
+Identify all four profiles as fictional. Alexander Theis is the project author and is separate from the company leadership.
+
+| Name | Role | Background |
+|---|---|---|
+| Ethan Mercer | Co-founder and CEO | Mechanical engineering and mountaineering |
+| Claire Bennett | Co-founder and Chief Product Officer | Technical apparel design |
+| Marcus Hayes | Chief Operating Officer | Outdoor equipment manufacturing and supply chains |
+| Maya Chen | Head of Sustainability | Environmental engineering and sustainable materials |
+
+## Draft leadership biographies (prompt 117)
+
+Each fictional profile pairs professional experience with a personal outdoor interest. The specific hobbies below are proposed copy.
+
+**Ethan Mercer | Co-Founder & CEO**
+
+A mechanical engineer and mountaineer, Ethan co-founded Summit Supply in Boulder in 2018. On weekends, he hikes Colorado’s fourteeners with a notebook in his pack to jot down ideas for gear improvements.
+
+**Claire Bennett | Co-Founder & Chief Product Officer**
+
+Claire designs technical apparel and leads product development at Summit Supply. She spends early mornings trail running in the foothills, where she tests how easily she can adjust a hood or reach a pocket without breaking stride.
+
+**Marcus Hayes | Chief Operating Officer**
+
+Marcus brings experience in outdoor equipment manufacturing to his work with factories and suppliers. He plans an annual backpacking trip with friends and takes particular pride in fitting the group’s kitchen into one small stuff sack.
+
+**Maya Chen | Head of Sustainability**
+
+An environmental engineer, Maya evaluates materials for durability and repairability. She spends winter weekends cross-country skiing and teaches friends how to patch torn gear.
+
+## Core values (prompt 118)
+
+Use four illustrated values on About Us. Innovation replaces Accessibility in the draft brand values only. Website accessibility requirements remain unchanged.
+
+- Quality. Design gear to withstand demanding conditions.
+- Innovation. Refine designs through field testing.
+- Sustainability. Choose materials responsibly and build gear to last.
+- Adventure. Encourage people to explore beyond familiar trails.
+
+## About Us layout (prompt 119)
+
+Use large landscape photography, alternating image and text sections, generous spacing and a single desktop row of four leadership portraits. Use the homepage navigation and minimalist cream footer. Preview before implementation.
+
+## About Us layout revision (prompts 120–121)
+
+The minimalist layout supersedes the editorial layout in prompt 119. Keep the snowy ridge hero and cream studio portraits. Use cream backgrounds, bold headings, fine dividers and compact team profiles. Replace alternating photo panels with text sections.

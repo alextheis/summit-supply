@@ -37,3 +37,7 @@ Standalone Playwright could not start Chromium because macOS denied Mach port re
 ## US4 homepage checkpoint, December 12, 2026
 
 Home.test.tsx first failed because the page was absent. After implementation, manage.py test passed 36 Python tests (one warning) and 5 Vitest tests. Ruff and the production build passed. The in-app browser measured 390 and 1440 px document widths at the matching viewports. Mobile category rows contained two, two and one tile, and desktop displayed five in one row. The desktop loaded all 12 homepage images. The winter link showed four gear items. The mobile fleece drawer disabled XL and required size selection. The mission link opened /about. Playwright discovered both new homepage scenarios with --list. They have not run in standalone Chromium. Full About and Contact acceptance checks remain pending.
+
+## About Us (FR-20)
+
+The initial component test failed on the missing About module. Following implementation, all six Vitest tests and the production build passed. In-app browser checks at 1440 and 390 pixels found no horizontal overflow. All four local portraits loaded at 480 pixels wide, aligned in one desktop row and stacked on mobile. The mobile Shop gear link opened /shop with 20 product cards. Standalone Playwright scenarios were added but have not been executed for this page.
