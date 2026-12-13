@@ -3,7 +3,7 @@ main.contact-page {
   color: var(--pine);
   background: #fcfaf5;
 }
-.lake-banner {
+.contact-banner {
   position: relative;
   isolation: isolate;
   display: flex;
@@ -11,21 +11,21 @@ main.contact-page {
   min-height: clamp(260px, 28vw, 510px);
   background: #224538;
 }
-.lake-banner img,
-.lake-banner:after {
+.contact-banner img,
+.contact-banner:after {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 42%;
+  object-position: 50% 56%;
   z-index: -1;
 }
-.lake-banner:after {
+.contact-banner:after {
   content: '';
   background: linear-gradient(19deg, #001f19cc, transparent 61%);
 }
-.lake-banner h1 {
+.contact-banner h1 {
   color: white;
   font-size: clamp(40px, 5.5vw, 86px);
   padding-block: clamp(28px, 4vw, 70px);
@@ -211,7 +211,10 @@ main.contact-page {
     font-size: 15px;
     align-items: flex-start;
   }
-  .lake-banner:after {
+  .contact-banner img {
+    object-position: 50% 62%;
+  }
+  .contact-banner:after {
     background: linear-gradient(0deg, #001b18cf, transparent 72%);
   }
 }

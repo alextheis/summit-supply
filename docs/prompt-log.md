@@ -1,6 +1,6 @@
 # Prompt log and decision record
 
-Alexander Theis · ChatGPT / Codex · chronological sequence from this conversation. Entries 4–19 correspond to decisions 1–16. Append subsequent prompts, including corrections and image prompts, with their actual tool and outcome.
+Alexander Theis · ChatGPT / Codex · entries 1–22 come from the prior ChatGPT conversation. Entries 23 onward come from this Codex session unless another tool is identified. Entries 4–19 correspond to decisions 1–16. Append subsequent prompts, including corrections and image prompts, with their actual tool and outcome.
 
 ## 1. Exam walkthrough
 
@@ -1486,7 +1486,7 @@ Checked localhost ports 5173, 8001 and 8002 before Playwright. All three refused
 
 Alexander Theis · Codex · December 13, 2026 UTC
 
-Terminal paste reconstructed with the matching JUnit output. Spacing normalized.
+Terminal output initially reconstructed from JUnit. Rechecked against the supplied Terminal paste during precommit review.
 
 ```text
 alextheis@Alexanders-MacBook-Air-2 Final Exam % python3 manage.py e2e
@@ -1509,309 +1509,309 @@ alextheis@Alexanders-MacBook-Air-2 Final Exam % python3 manage.py e2e
 
 Running 14 tests using 1 worker
 
-  ✘   1 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 (4.9s)
+  ✘   1 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 (4.9s)
 
-  ✘   2 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 (4.1s)
+  ✘   2 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 (4.1s)
 
-  ✓   3 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 390 (758ms)
+  ✓   3 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 390 (758ms)
 
-  ✓   4 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 1440 (696ms)
+  ✓   4 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 1440 (696ms)
 
-  ✓   5 tests/e2e/checkout.spec.ts:3:1 › recover from a decline and print one receipt (1.0s)
+  ✓   5 tests/e2e/checkout.spec.ts:3:1 › recover from a decline and print one receipt (1.0s)
 
-  ✓   6 tests/e2e/recovery.spec.ts:3:1 › explicit same-tab retry after the final headlamp response is lost (904ms)
+  ✓   6 tests/e2e/recovery.spec.ts:3:1 › explicit same-tab retry after the final headlamp response is lost (904ms)
 
-  ✓   7 tests/e2e/recovery.spec.ts:45:1 › unavailable inventory can be retried and invalid links recover (427ms)
+  ✓   7 tests/e2e/recovery.spec.ts:45:1 › unavailable inventory can be retried and invalid links recover (427ms)
 
-  ✓   8 tests/e2e/stock.spec.ts:20:1 › two profiles reviewing the last medium cannot both buy it (1.1s)
+  ✓   8 tests/e2e/stock.spec.ts:20:1 › two profiles reviewing the last medium cannot both buy it (1.1s)
 
-  ✓   9 tests/e2e/store.spec.ts:3:3 › home links and inventory at 390 (911ms)
+  ✓   9 tests/e2e/store.spec.ts:3:3 › home links and inventory at 390 (911ms)
 
-  ✓  10 tests/e2e/store.spec.ts:3:3 › home links and inventory at 1440 (982ms)
+  ✓  10 tests/e2e/store.spec.ts:3:3 › home links and inventory at 1440 (982ms)
 
-  ✓  11 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 390 (624ms)
+  ✓  11 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 390 (624ms)
 
-  ✓  12 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 1440 (515ms)
+  ✓  12 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 1440 (515ms)
 
-  ✓  13 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 390 (820ms)
+  ✓  13 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 390 (820ms)
 
-  ✓  14 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 1440 (832ms)
+  ✓  14 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 1440 (832ms)
 
-  1) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ─────────────────────────────────
+  1) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ────────────────────
 
-    Error: /
+    Error: /
 
-    expect(received).toEqual(expected) // deep equality
+    expect(received).toEqual(expected) // deep equality
 
-    - Expected  -  1
+    - Expected  -  1
 
-    + Received  + 52
+    + Received  + 52
 
-    - Array []
+    - Array []
 
-    + Array [
+    + Array [
 
-    +   Array [
+    +   Array [
 
-    +     "color-contrast",
+    +     "color-contrast",
 
-    +     Array [
+    +     Array [
 
-    +       Array [
+    +       Array [
 
-    +         ".row > a[href$=\"shop\"]",
+    +         ".row > a[href$=\"shop\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href$=\"shop/1\"]",
+    +         ".caption > a[href$=\"shop/1\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(1) > .caption > span",
+    +         "article:nth-child(1) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(1) > .availability",
+    +         "article:nth-child(1) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href$=\"shop/5\"]",
+    +         ".caption > a[href$=\"shop/5\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(2) > .caption > span",
+    +         "article:nth-child(2) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(2) > .availability",
+    +         "article:nth-child(2) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href=\"/shop/10\"]",
+    +         ".caption > a[href=\"/shop/10\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(3) > .caption > span",
+    +         "article:nth-child(3) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(3) > .availability",
+    +         "article:nth-child(3) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href=\"/shop/13\"]",
+    +         ".caption > a[href=\"/shop/13\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(4) > .caption > span",
+    +         "article:nth-child(4) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(4) > .availability",
+    +         "article:nth-child(4) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "div > p",
+    +         "div > p",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".under",
+    +         ".under",
 
-    +       ],
+    +       ],
 
-    +     ],
+    +     ],
 
-    +   ],
+    +   ],
 
-    + ]
+    + ]
 
-      27 |           path,
+      27 |           path,
 
-      28 |         )
+      28 |         )
 
-    **>** 29 |         .toEqual([])
+    **>** 29 |         .toEqual([])
 
-         |          ^
+         |          ^
 
-      30 |     }
+      30 |     }
 
-      31 |   })
+      31 |   })
 
-      32 | }
+      32 | }
 
-        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
+        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
 
-    Error Context: test-results/accessibility-accessibility-and-page-widths-at-390/error-context.md
+    Error Context: test-results/accessibility-accessibility-and-page-widths-at-390/error-context.md
 
-  2) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ────────────────────────────────
+  2) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ───────────────────
 
-    Error: /
+    Error: /
 
-    expect(received).toEqual(expected) // deep equality
+    expect(received).toEqual(expected) // deep equality
 
-    - Expected  -  1
+    - Expected  -  1
 
-    + Received  + 52
+    + Received  + 52
 
-    - Array []
+    - Array []
 
-    + Array [
+    + Array [
 
-    +   Array [
+    +   Array [
 
-    +     "color-contrast",
+    +     "color-contrast",
 
-    +     Array [
+    +     Array [
 
-    +       Array [
+    +       Array [
 
-    +         ".row > a[href$=\"shop\"]",
+    +         ".row > a[href$=\"shop\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href$=\"shop/1\"]",
+    +         ".caption > a[href$=\"shop/1\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(1) > .caption > span",
+    +         "article:nth-child(1) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(1) > .availability",
+    +         "article:nth-child(1) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href$=\"shop/5\"]",
+    +         ".caption > a[href$=\"shop/5\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(2) > .caption > span",
+    +         "article:nth-child(2) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(2) > .availability",
+    +         "article:nth-child(2) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href=\"/shop/10\"]",
+    +         ".caption > a[href=\"/shop/10\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(3) > .caption > span",
+    +         "article:nth-child(3) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(3) > .availability",
+    +         "article:nth-child(3) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".caption > a[href=\"/shop/13\"]",
+    +         ".caption > a[href=\"/shop/13\"]",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(4) > .caption > span",
+    +         "article:nth-child(4) > .caption > span",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "article:nth-child(4) > .availability",
+    +         "article:nth-child(4) > .availability",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         "div > p",
+    +         "div > p",
 
-    +       ],
+    +       ],
 
-    +       Array [
+    +       Array [
 
-    +         ".under",
+    +         ".under",
 
-    +       ],
+    +       ],
 
-    +     ],
+    +     ],
 
-    +   ],
+    +   ],
 
-    + ]
+    + ]
 
-      27 |           path,
+      27 |           path,
 
-      28 |         )
+      28 |         )
 
-    **>** 29 |         .toEqual([])
+    **>** 29 |         .toEqual([])
 
-         |          ^
+         |          ^
 
-      30 |     }
+      30 |     }
 
-      31 |   })
+      31 |   })
 
-      32 | }
+      32 | }
 
-        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
+        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
 
-    Error Context: test-results/accessibility-accessibility-and-page-widths-at-1440/error-context.md
+    Error Context: test-results/accessibility-accessibility-and-page-widths-at-1440/error-context.md
 
-  2 failed
+  2 failed
 
-    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ─────────────────────
+    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ─────────────────────
 
-    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ─────────────────────
+    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ─────────────────────
 
-  12 passed (22.6s)
+  12 passed (22.6s)
 
 e2e failed: Command '['/usr/local/bin/node', 'node_modules/@playwright/test/cli.js', 'test']' returned non-zero exit status 1.
 
@@ -1883,3 +1883,347 @@ Running 14 tests using 1 worker
 ```
 
 Verified the JUnit summary and updated the verification, review and traceability records.
+
+## 136. Local testing commit
+
+Alexander Theis · Codex · December 13, 2026 UTC
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git add .github README.md docs frontend manage.py pyproject.toml scripts specs tests
+
+git commit -m "test: expand automated coverage, resolve accessibility issues and configure CI"
+
+git status
+
+[main 5af4d14] test: expand automated coverage, resolve accessibility issues and configure CI
+
+ 24 files changed, 1268 insertions(+), 80 deletions(-)
+
+ create mode 100644 .github/workflows/ci.yml
+
+ create mode 100644 docs/demo.md
+
+ create mode 100644 docs/review.md
+
+ create mode 100644 frontend/eslint.config.mjs
+
+ create mode 100644 frontend/src/app/journeys.test.tsx
+
+ create mode 100644 frontend/tests/e2e/accessibility.spec.ts
+
+ create mode 100644 frontend/tests/e2e/recovery.spec.ts
+
+ create mode 100644 frontend/tests/e2e/stock.spec.ts
+
+ create mode 100644 tests/integration/test_races.py
+
+On branch main
+
+Untracked files:
+
+  (use "git add <file>..." to include in what will be committed)
+
+	generated_images/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Confirmed 5af4d14, excluded local image originals from Git and started handoff checks using a Git archive of that commit.
+
+## 137. Begin personal storefront review
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+eyah
+```
+
+Started the local storefront for Alex's review. Personal observations pending.
+
+## 138. Contact banner photography
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+i would like to find a picture from the internet for the "How can we help?" banner
+```
+
+Reviewed the Contact banner layout and shortlisted Unsplash photos for Alex to choose from.
+
+## 139. Contact banner selection
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+A
+```
+
+Selected Frank’s Mirror Lake photograph. Updated the local banner, responsive crop, alternative text and credit in docs/assets.md.
+
+## 140. Contact banner alternative
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+try c
+```
+
+Previewed option C in place of Mirror Lake. Updated responsive positioning, alt text and photo credit.
+
+## 141. Final Contact banner choice
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+c
+```
+
+Kept option C, renamed the asset to ridge-hiker.webp and recorded the selection in docs/review.md.
+
+## 142. Catalog and cart review
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+looks good
+```
+
+Recorded overall feedback in docs/review.md and prepared the simulated checkout walkthrough.
+
+## 143. Checkout review
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+its good
+```
+
+Recorded overall checkout feedback and inspected current inventory and order summaries without changing data.
+
+## 144. Personal inventory inspection
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % python3 manage.py inspect
+
+Units: 283
+
+Ridgeline 28L Daypack [DEFAULT] 16
+
+Summit 45L Hiking Pack [DEFAULT] 9
+
+Expedition 65L Pack [DEFAULT] 2
+
+Trailhead 18L Daypack [DEFAULT] 24
+
+Alpine 2-Person Tent [DEFAULT] 4
+
+Basecamp Sleeping Bag [DEFAULT] 12
+
+Horizon Sleeping Pad [DEFAULT] 0
+
+Timberline Camp Chair [DEFAULT] 16
+
+Traverse Hiking Boots [7] 2
+
+Traverse Hiking Boots [8] 4
+
+Traverse Hiking Boots [9] 5
+
+Traverse Hiking Boots [10] 3
+
+Traverse Hiking Boots [11] 0
+
+Ridge Trail Runners [7] 3
+
+Ridge Trail Runners [8] 6
+
+Ridge Trail Runners [9] 7
+
+Ridge Trail Runners [10] 4
+
+Ridge Trail Runners [11] 2
+
+Canyon Hiking Sandals [7] 0
+
+Canyon Hiking Sandals [8] 3
+
+Canyon Hiking Sandals [9] 4
+
+Canyon Hiking Sandals [10] 2
+
+Canyon Hiking Sandals [11] 1
+
+Glacier Waterproof Boots [7] 0
+
+Glacier Waterproof Boots [8] 0
+
+Glacier Waterproof Boots [9] 0
+
+Glacier Waterproof Boots [10] 0
+
+Glacier Waterproof Boots [11] 0
+
+Alpine Fleece Jacket [S] 4
+
+Alpine Fleece Jacket [M] 1
+
+Alpine Fleece Jacket [L] 6
+
+Alpine Fleece Jacket [XL] 0
+
+Summit Rain Shell [S] 0
+
+Summit Rain Shell [M] 1
+
+Summit Rain Shell [L] 2
+
+Summit Rain Shell [XL] 0
+
+Trail Performance Shirt [S] 6
+
+Trail Performance Shirt [M] 10
+
+Trail Performance Shirt [L] 8
+
+Trail Performance Shirt [XL] 4
+
+Ridgeline Hiking Pants [S] 2
+
+Ridgeline Hiking Pants [M] 5
+
+Ridgeline Hiking Pants [L] 4
+
+Ridgeline Hiking Pants [XL] 1
+
+Stainless Steel Water Bottle [DEFAULT] 35
+
+Rechargeable Headlamp [DEFAULT] 1
+
+Trekking Poles [DEFAULT] 14
+
+Merino Wool Socks [DEFAULT] 50
+
+Orders:
+
+SS-2026-666120 total 9699 cents | Ridgeline 28L Daypack [DEFAULT] 1 x 8999 cents
+
+SS-2026-EC5C5C total 9699 cents | Ridgeline 28L Daypack [DEFAULT] 1 x 8999 cents
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Compared the inspection with the live inventory API. See docs/review.md.
+
+## 145. Confirmation of two intended purchases
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+yes
+```
+
+Alex confirmed both orders were intentional. Updated docs/review.md.
+
+## 146. Reason for local execution
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+A
+```
+
+Alex selected simpler instructor setup without cloud credentials. Recorded in docs/review.md and docs/report-plan.md.
+
+## 147. Reasons for Spec-Driven Development
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+d
+```
+
+Alex selected all three reasons. Recorded the professor's recommendation, the goal of defining requirements before coding and the goal of controlling AI-generated code to reduce errors.
+
+## 148. Benefits of AI assistance
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+d
+```
+
+Alex selected all three benefits. Recorded his assessment in docs/review.md and docs/report-plan.md.
+
+## 149. Limitations of AI assistance
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+C and B
+```
+
+Recorded permission restrictions and the need for additional design instructions in docs/review.md and docs/report-plan.md.
+
+## 150. What Alex would change
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+B
+```
+
+Alex would establish more detailed visual requirements earlier. Updated the review and report outline.
+
+## 151. Technical report style
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+B
+```
+
+Selected a professional technical report with subtle Summit Supply branding, forest-green headings, architecture diagrams and tables. Codex drafted the report using project records and Alex's feedback.
+
+## 152. Rubric review
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+everything lgtm as long as we've met the requirements that were displayed in the rubric
+```
+
+Checked the seven Option 1 criteria and submission checklist. Updated docs/review.md with evidence and outstanding items.
+
+## 153. Submission sequence
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+can we make the demonstration recording last
+```
+
+Updated docs/review.md to schedule the demonstration recording after repository verification.
+
+## 154. Final local checks
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+lets do it
+```
+
+Checked prompt sequence, updated verification notes, reran lint, build and coverage and stopped the preview for the browser retest. Publication remains on hold.
+
+## 155. Final Playwright confirmation
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+all passed
+```
+
+Verified the saved JUnit result after the Contact banner revision. Updated the report and verification notes.

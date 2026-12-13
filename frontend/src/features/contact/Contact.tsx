@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { useLocation } from 'react-router-dom'
-import lake from '../../assets/brand/lake.webp'
+import ridgeHiker from '../../assets/brand/ridge-hiker.webp'
 import './contact.css'
 
 const channels = [
@@ -153,10 +153,10 @@ export function Contact() {
   const { hash } = useLocation()
   return (
     <>
-      <section className="lake-banner">
+      <section className="contact-banner">
         <img
-          src={lake}
-          alt="A pine forest and mountains reflected in a turquoise lake"
+          src={ridgeHiker}
+          alt="A lone hiker on a sunlit rocky ridge beneath snow-covered peaks"
           fetchPriority="high"
         />
         <div className="wrap">

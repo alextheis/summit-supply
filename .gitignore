@@ -18,3 +18,6 @@ htmlcov/
 test-results/
 playwright-report/
 *.log
+
+# Local source images. Optimized storefront assets live in frontend/public.
+/generated_images/

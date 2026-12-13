@@ -87,3 +87,15 @@ Alex's Terminal run and the matching JUnit report show 12 of 14 passing in 22.6 
 After the CSS correction, Alex ran python3 manage.py e2e. The local frontend/coverage/browser.xml records 14 tests in 20.033436 seconds with zero failures, errors or skips. See prompt 135 for terminal evidence. Both 390 and 1440 pixel checks passed on home, About, Contact, shop, product 1, cart and checkout entry. Automated axe checks cover selected WCAG rules. Receipt print styling was emulated without saving a PDF.
 
 Vite initially forwarded the Playwright readiness request for /api/v1/products before Uvicorn accepted connections on port 8001. Both APIs started, the readiness probe recovered and all tests ran. The startup message required no manual intervention.
+
+## Phase 11 handoff check for 5af4d14
+
+On December 12, 2026 ET, Codex extracted only the files in commit 5af4d14 with git archive. No local image originals, environment file, SQLite database or installed dependencies were copied. Python and npm could reuse package download caches. On macOS with Python 3.12.10, Node 24.20.0 and npm 11.19.0, manage.py check, setup, inspect, lint, build and coverage succeeded. Pytest passed 43 tests with one warning and 299/299 statements covered. Vitest passed 20 tests with 337/359 lines covered.
+
+Using the archived copy's isolated database, start served inventory through Vite with HTTP 200. A two-item purchase returned HTTP 201 and SS-2026-B475A2. A distinct order for the same basket returned HTTP 409 STOCK_CHANGED. The SQLite dump was identical after rejection and restart. Reset was exercised only on this disposable copy. The 14 browser passes above are from Alex's Terminal run before commit. Hosted CI and a public clone have not been verified.
+
+## Final local checks, December 13, 2026
+
+After the Contact banner change, check, lint, build and coverage passed. Pytest reported 43 passes and one warning, with 299/299 statements covered. Vitest reported 20 passes with 337/359 lines covered. The prior 14-test Playwright result predates the new banner. The preview server was stopped to free all three ports for the final browser retest.
+
+Alex reran python3 manage.py e2e on December 13 after the banner revision. The saved frontend/coverage/browser.xml recorded 14 test cases across six suites in 16.34 seconds, with zero failures, errors or skipped tests. This includes both accessibility widths and the Contact page scenarios. See prompt 155.

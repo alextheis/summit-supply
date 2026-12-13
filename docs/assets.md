@@ -44,4 +44,4 @@ The four fictional portraits were generated together using the approved layout a
 
 ## Contact Us (FR-21)
 
-[Calm turquoise lake reflects pine forest and mountains](https://unsplash.com/photos/calm-turquoise-lake-reflects-pine-forest-and-mountains-qIRMpfkdg_Y) by Nathalie Lays, [Unsplash License](https://unsplash.com/license). Stored locally as frontend/src/assets/brand/lake.webp at 2200 pixels wide. Support icons are inline SVGs.
+[Lone hiker on a rocky mountain ridge at sunset](https://unsplash.com/photos/lone-hiker-stands-on-a-rocky-mountain-ridge-at-sunset-6YV8BWSqhL0) by Tomas Trajan, [Unsplash License](https://unsplash.com/license). Stored locally as frontend/src/assets/brand/ridge-hiker.webp at 2160 pixels wide. Support icons are inline SVGs.
