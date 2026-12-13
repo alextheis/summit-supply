@@ -27,13 +27,27 @@ Use synthetic details only. Starting with an empty cart and fresh seed data, add
 
 Select Visa ending 0002 for a decline or Mastercard ending 9999 for a processing error. Review and place the simulated order. The cart should remain intact. Go back and choose Visa ending 4242 or Mastercard ending 5555, then review and place the order. Use Print / Save as PDF before refreshing. The receipt is held in memory and refreshing removes it. Use `python3 manage.py inspect` to check persisted orders and remaining stock. If the status is uncertain, retry with the same details in the same tab.
 
+## Verification from the repository root
+
+Run each command after setup. A nonzero exit means a check needs attention.
+
+| Command | What to check |
+|---|---|
+| `python3 manage.py lint` | Ruff and ESLint finish without errors |
+| `python3 manage.py build` | TypeScript passes and Vite writes frontend/dist |
+| `python3 manage.py coverage` | Pytest and Vitest both pass. Open coverage/python/index.html and frontend/coverage/index.html |
+| `python3 manage.py e2e` | Chromium exercises the storefront on isolated data. Review frontend/coverage/browser.xml |
+
+Run coverage before browser tests because Vitest clears its output folder. For the recording, follow the [two-profile walkthrough](docs/demo.md). See the [rubric review](docs/review.md) for outstanding checks.
+
 ## Browser tests
 
 Stop the local development server with Ctrl+C first. After setup, run the following from the repository root.
 
 ```sh
-cd frontend
-npm run test:e2e
+python3 manage.py e2e
 ```
 
 Playwright starts the services and Vite on ports 8001, 8002 and 5173 using a disposable SQLite database. The test runner uses the Chromium installation from setup. Run it in a terminal that permits Chromium to launch. The Python and Vitest command above runs independently of the browser suite.
+
+On Linux with missing Chromium libraries, run `cd frontend`, then `npx playwright install-deps chromium` and return to the root with `cd ..`. This may require administrator access. If Chromium reports a macOS Mach port permission error, use a regular Terminal window outside the restricted session. A browser launch failure leaves browser assertions unverified. Resetting SQLite does not clear browser storage. Use fresh profiles or clear the site data for a repeatable demo.

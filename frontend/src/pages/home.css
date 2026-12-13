@@ -225,13 +225,12 @@ footer.home-footer {
       animation-timeline: view();
       animation-range: entry 0% entry 25%;
     }
+    /* Keep text at full contrast throughout the scroll animation. */
     @keyframes rise {
       from {
-        opacity: 0.55;
         transform: translateY(12px);
       }
       to {
-        opacity: 1;
         transform: none;
       }
     }

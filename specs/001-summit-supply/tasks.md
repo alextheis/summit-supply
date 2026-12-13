@@ -36,7 +36,7 @@ SC-02 and SC-05. Block story work until setup, isolation and reset are repeatabl
 First demonstrable increment. Find a pack, add it, reload, edit and empty the cart.
 
 - [x] T018 [P] [US1] Test inventory list, name, ID, 404 and changed quantities after a purchase in tests/integration/test_inventory.py and tests/integration/test_persistence.py.
-- [ ] T019 [P] [US1] Test sizes, filters, sorting, cart reducer, undo and shipping progress in frontend/src/features/cart/cart.test.tsx.
+- [x] T019 [P] [US1] Test sizes, filters, sorting, cart reducer, undo and shipping progress in frontend/src/features/cart/cart.test.tsx and frontend/src/app/journeys.test.tsx.
 - [ ] T020 [P] [US1] Exercise all US1 acceptance cases in tests/e2e/catalog.spec.ts including mobile details and synchronized drawers.
 - [x] T021 [US1] Implement inventory queries in services/inventory/products.py and register routes in services/inventory/main.py.
 - [x] T022 [US1] Add typed inventory requests in frontend/src/api/inventory.ts and URL filters, availability labels and sorting in frontend/src/features/catalog/Catalog.tsx.
@@ -50,7 +50,7 @@ Complete two distinct purchases and match receipts to persisted records after re
 
 - [x] T026 [P] [US2] Test read-only preview and submit contracts, invalid inputs, revised prices and synthetic payments in tests/integration/test_orders.py.
 - [x] T027 [P] [US2] Test cent totals, exact $100 fixture, shipping dates and validation in services/orders/test_pricing.py.
-- [ ] T028 [P] [US2] Test US2 checkout, back navigation, decline recovery, receipt printing and refresh in frontend/tests/e2e/checkout.spec.ts.
+- [x] T028 [P] [US2] Test US2 checkout, back navigation, decline recovery, receipt print layout and refresh in frontend/tests/e2e/checkout.spec.ts.
 - [x] T029 [P] [US2] Test inline validation and demo data in frontend/src/features/checkout/Checkout.test.tsx.
 - [x] T030 [US2] Build Pydantic input schemas and safe demo codes in services/orders/schemas.py per FR-13 and FR-15.
 - [x] T031 [US2] Implement server totals, date rules, payment simulation and preview in services/orders/pricing.py.
@@ -63,27 +63,27 @@ Complete two distinct purchases and match receipts to persisted records after re
 
 Prove AC-03 and AC-04 with independent buyers and a stale multi-line order.
 
-- [ ] T036 [P] [US3] Test concurrent last-unit orders on independent connections, duplicate variant lines, busy timeout and rollback after a later failure in tests/integration/test_races.py.
+- [x] T036 [P] [US3] Test concurrent last-unit orders on independent connections, duplicate variant lines, busy timeout and rollback after a later failure in tests/integration/test_races.py.
 - [ ] T037 [P] [US3] Exercise two browser profiles and size conflicts in tests/e2e/stock.spec.ts. Compare all affected records before and after rejection.
-- [ ] T038 [US3] Complete bounded lock handling and variant-specific failures in services/orders/checkout.py.
-- [ ] T039 [US3] Refresh availability, retain editable lines and identify affected sizes in frontend/src/features/cart/Cart.tsx and frontend/src/features/checkout/Checkout.tsx.
+- [x] T038 [US3] Complete bounded lock handling and variant-specific failures in services/orders/checkout.py.
+- [x] T039 [US3] Refresh availability, retain editable lines and identify affected sizes in frontend/src/features/cart/Cart.tsx and frontend/src/features/checkout/Checkout.tsx.
 
 ## 6. US5 · Recovery (P1)
 
 Distinguish two buyers from one buyer retrying after a lost response.
 
-- [ ] T040 [P] [US5] Test identical and conflicting keys including concurrent replay in tests/integration/test_replay.py.
+- [x] T040 [P] [US5] Test identical and conflicting keys including concurrent replay in tests/integration/test_orders.py and tests/integration/test_races.py.
 - [ ] T041 [P] [US5] Test US5 outages, accessible alerts, unknown routes and lost response after buying the last unit in tests/e2e/recovery.spec.ts. Check storage and logs.
-- [ ] T042 [US5] Handle replay before new stock checks and safely resolve key collisions in services/orders/checkout.py.
-- [ ] T043 [US5] Implement pending-key recovery in frontend/src/features/checkout/recovery.ts. Cover lost responses without automatic submission.
-- [ ] T044 [US5] Add loading states, retry, alerts, toasts and branded 404 in frontend/src/app/App.tsx and frontend/src/features/catalog/Catalog.tsx.
+- [x] T042 [US5] Handle replay before new stock checks and safely resolve key collisions in services/orders/checkout.py.
+- [x] T043 [US5] Implement pending-key recovery in frontend/src/features/checkout/Checkout.tsx. Cover lost responses without automatic submission.
+- [x] T044 [US5] Add loading states, retry, alerts, toasts and branded 404 in frontend/src/app/App.tsx and frontend/src/features/catalog/Catalog.tsx.
 
 ## 7. US4 · Store and support (P2)
 
 Verify navigation and simulated support without outbound messages or stored form data.
 
 - [x] T047a [US4] Implement FR-19 homepage and responsive navigation in frontend/src/pages/Home.tsx and frontend/src/app/App.tsx. Use local photos from frontend/public/landscapes and document them in docs/assets.md. See frontend/src/pages/Home.test.tsx and docs/verification.md for checks.
-- [ ] T045 [P] [US4] Exercise US4, footer links, FAQs, form validation and no transmission in frontend/tests/e2e/store.spec.ts.
+- [x] T045 [P] [US4] Exercise US4, footer links, FAQs, form validation and no transmission in frontend/tests/e2e/store.spec.ts.
 - [x] T046 [US4] Source licensed landscape photos and generate fictional leader portraits in frontend/src/assets/brand/. Record sources and verbatim prompts in docs/assets.md and docs/prompt-log.md.
 - [x] T047 [US4] Build frontend/src/pages/Home.tsx with current featured inventory and category links and frontend/src/pages/About.tsx per FR-19–20.
 - [x] T048 [US4] Build support and simulated form in frontend/src/features/contact/Contact.tsx and connect all routes in frontend/src/app/App.tsx.
@@ -93,8 +93,8 @@ Verify navigation and simulated support without outbound messages or stored form
 SC-01–05. Preserve evidence and distinguish automated results from Alex’s observations.
 
 - [ ] T049 Run all journeys at 390 and 1440 pixels with overflow checks and axe in tests/e2e/accessibility.spec.ts and frontend/playwright.config.ts.
-- [ ] T050 Complete coverage, build and lint commands in manage.py and scripts/test.py. Configure .github/workflows/ci.yml for push and PR checks, audits and redacted artifacts. Do not publish.
-- [ ] T051 Validate quickstart from a clean checkout, document OS prerequisites, commands, inspection and troubleshooting in README.md and record observed results in docs/verification.md.
+- [x] T050 Complete coverage, build and lint commands in manage.py and scripts/test.py. Configure .github/workflows/ci.yml for push and PR checks, audits and redacted artifacts. Do not publish.
+- [x] T051 Validate quickstart from a clean checkout, document OS prerequisites, commands, inspection and troubleshooting in README.md and record observed results in docs/verification.md.
 - [ ] T052 Update specs/001-summit-supply/traceability.md with actual results, coverage, failures and retests. Record Alex’s own findings separately in docs/review.md.
 - [ ] T053 Prepare docs/demo.md and docs/report-plan.md with diagrams, references, disclosures and verified evidence. Produce the Word and PDF report using Alex’s reflection and verify the recording checklist.
 
@@ -117,3 +117,7 @@ Once local Git is writable, preserve the approved planning baseline first. Commi
 | T051–053 | docs: verify setup and compile submission evidence |
 
 These are proposed commits only. Keep the verbatim log current throughout. Obtain separate approval before publishing.
+
+### Browser retest, December 12 ET
+
+All 14 scenarios passed. T020, T037, T041 and T049 have passing automated evidence for the implemented scenarios. The catalog test uses quick add, database comparisons run separately from the two-profile browser test, and the axe scans cover seven routes at two widths. Broader acceptance checks and personal review remain separate. See [verification](../../docs/verification.md).

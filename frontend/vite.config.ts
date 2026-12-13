@@ -12,5 +12,17 @@ export default defineConfig({
       '/api/v1/products': 'http://127.0.0.1:8001',
     },
   },
-  test: { environment: 'jsdom', include: ['src/**/*.test.{ts,tsx}'] },
+  test: {
+    maxWorkers: 2,
+    testTimeout: 15000,
+    coverage: {
+      provider: 'v8',
+      include: ['src/**/*.{ts,tsx}'],
+      exclude: ['**/*.test.*'],
+      reporter: ['text', 'html', 'json-summary', 'lcov'],
+      thresholds: { lines: 80 },
+    },
+    environment: 'jsdom',
+    include: ['src/**/*.test.{ts,tsx}'],
+  },
 })

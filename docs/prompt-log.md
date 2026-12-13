@@ -1443,3 +1443,443 @@ its good
 ```
 
 Approved the Contact Us page for FR-21.
+
+## 130. Verification phase
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+lets fo
+```
+
+## 131. Verification phase confirmation
+
+Alexander Theis · Codex · December 12, 2026
+
+```text
+go
+```
+
+Begin rubric review, testing, automation and setup verification. See docs/verification.md.
+
+## 132. Continue verification
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+continue
+```
+
+Continue Phase 10 tests, CI and reproducibility verification. See docs/verification.md.
+
+## 133. Development server status
+
+Alexander Theis · Codex · December 13, 2026 UTC
+
+```text
+has the development server stopped
+```
+
+Checked localhost ports 5173, 8001 and 8002 before Playwright. All three refused connections.
+
+## 134. Terminal Playwright results
+
+Alexander Theis · Codex · December 13, 2026 UTC
+
+Terminal paste reconstructed with the matching JUnit output. Spacing normalized.
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % python3 manage.py e2e
+
+[WebServer] INFO:     Started server process [71637]
+
+[WebServer] INFO:     Waiting for application startup.
+
+[WebServer] INFO:     Started server process [71638]
+
+[WebServer] INFO:     Waiting for application startup.
+
+[WebServer] INFO:     Application startup complete.
+
+[WebServer] INFO:     Application startup complete.
+
+[WebServer] INFO:     Uvicorn running on [http://127.0.0.1:8001](http://127.0.0.1:8001) (Press CTRL+C to quit)
+
+[WebServer] INFO:     Uvicorn running on [http://127.0.0.1:8002](http://127.0.0.1:8002) (Press CTRL+C to quit)
+
+Running 14 tests using 1 worker
+
+  ✘   1 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 (4.9s)
+
+  ✘   2 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 (4.1s)
+
+  ✓   3 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 390 (758ms)
+
+  ✓   4 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 1440 (696ms)
+
+  ✓   5 tests/e2e/checkout.spec.ts:3:1 › recover from a decline and print one receipt (1.0s)
+
+  ✓   6 tests/e2e/recovery.spec.ts:3:1 › explicit same-tab retry after the final headlamp response is lost (904ms)
+
+  ✓   7 tests/e2e/recovery.spec.ts:45:1 › unavailable inventory can be retried and invalid links recover (427ms)
+
+  ✓   8 tests/e2e/stock.spec.ts:20:1 › two profiles reviewing the last medium cannot both buy it (1.1s)
+
+  ✓   9 tests/e2e/store.spec.ts:3:3 › home links and inventory at 390 (911ms)
+
+  ✓  10 tests/e2e/store.spec.ts:3:3 › home links and inventory at 1440 (982ms)
+
+  ✓  11 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 390 (624ms)
+
+  ✓  12 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 1440 (515ms)
+
+  ✓  13 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 390 (820ms)
+
+  ✓  14 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 1440 (832ms)
+
+  1) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ─────────────────────────────────
+
+    Error: /
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+
+    + Received  + 52
+
+    - Array []
+
+    + Array [
+
+    +   Array [
+
+    +     "color-contrast",
+
+    +     Array [
+
+    +       Array [
+
+    +         ".row > a[href$=\"shop\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href$=\"shop/1\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(1) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(1) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href$=\"shop/5\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(2) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(2) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href=\"/shop/10\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(3) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(3) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href=\"/shop/13\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(4) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(4) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         "div > p",
+
+    +       ],
+
+    +       Array [
+
+    +         ".under",
+
+    +       ],
+
+    +     ],
+
+    +   ],
+
+    + ]
+
+      27 |           path,
+
+      28 |         )
+
+    **>** 29 |         .toEqual([])
+
+         |          ^
+
+      30 |     }
+
+      31 |   })
+
+      32 | }
+
+        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
+
+    Error Context: test-results/accessibility-accessibility-and-page-widths-at-390/error-context.md
+
+  2) tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ────────────────────────────────
+
+    Error: /
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+
+    + Received  + 52
+
+    - Array []
+
+    + Array [
+
+    +   Array [
+
+    +     "color-contrast",
+
+    +     Array [
+
+    +       Array [
+
+    +         ".row > a[href$=\"shop\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href$=\"shop/1\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(1) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(1) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href$=\"shop/5\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(2) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(2) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href=\"/shop/10\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(3) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(3) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         ".caption > a[href=\"/shop/13\"]",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(4) > .caption > span",
+
+    +       ],
+
+    +       Array [
+
+    +         "article:nth-child(4) > .availability",
+
+    +       ],
+
+    +       Array [
+
+    +         "div > p",
+
+    +       ],
+
+    +       Array [
+
+    +         ".under",
+
+    +       ],
+
+    +     ],
+
+    +   ],
+
+    + ]
+
+      27 |           path,
+
+      28 |         )
+
+    **>** 29 |         .toEqual([])
+
+         |          ^
+
+      30 |     }
+
+      31 |   })
+
+      32 | }
+
+        at /Users/alextheis/Classes/OSU/AU 26/CSE5234/Final Exam/frontend/tests/e2e/accessibility.spec.ts:29:10
+
+    Error Context: test-results/accessibility-accessibility-and-page-widths-at-1440/error-context.md
+
+  2 failed
+
+    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 ─────────────────────
+
+    tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 ─────────────────────
+
+  12 passed (22.6s)
+
+e2e failed: Command '['/usr/local/bin/node', 'node_modules/@playwright/test/cli.js', 'test']' returned non-zero exit status 1.
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Removed the homepage opacity animation after two contrast failures. See docs/verification.md.
+
+## 135. Playwright retest after homepage correction
+
+Alexander Theis · Codex · December 13, 2026 UTC
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % python3 manage.py e2e
+
+[WebServer] 10:17:30 PM **[vite]** http proxy error: /api/v1/products
+
+[WebServer] Error: connect ECONNREFUSED 127.0.0.1:8001
+
+[WebServer]     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2017:16)
+
+[WebServer] INFO:     Started server process [72517]
+
+[WebServer] INFO:     Waiting for application startup.
+
+[WebServer] INFO:     Started server process [72518]
+
+[WebServer] INFO:     Waiting for application startup.
+
+[WebServer] INFO:     Application startup complete.
+
+[WebServer] INFO:     Application startup complete.
+
+[WebServer] INFO:     Uvicorn running on [http://127.0.0.1:8001](http://127.0.0.1:8001) (Press CTRL+C to quit)
+
+[WebServer] INFO:     Uvicorn running on [http://127.0.0.1:8002](http://127.0.0.1:8002) (Press CTRL+C to quit)
+
+Running 14 tests using 1 worker
+
+  ✓   1 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 390 (4.0s)
+
+  ✓   2 tests/e2e/accessibility.spec.ts:5:3 › accessibility and page widths at 1440 (3.9s)
+
+  ✓   3 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 390 (661ms)
+
+  ✓   4 tests/e2e/catalog.spec.ts:4:3 › catalog and cart at 1440 (599ms)
+
+  ✓   5 tests/e2e/checkout.spec.ts:3:1 › recover from a decline and print one receipt (1.1s)
+
+  ✓   6 tests/e2e/recovery.spec.ts:3:1 › explicit same-tab retry after the final headlamp response is lost (886ms)
+
+  ✓   7 tests/e2e/recovery.spec.ts:45:1 › unavailable inventory can be retried and invalid links recover (474ms)
+
+  ✓   8 tests/e2e/stock.spec.ts:20:1 › two profiles reviewing the last medium cannot both buy it (1.1s)
+
+  ✓   9 tests/e2e/store.spec.ts:3:3 › home links and inventory at 390 (884ms)
+
+  ✓  10 tests/e2e/store.spec.ts:3:3 › home links and inventory at 1440 (998ms)
+
+  ✓  11 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 390 (538ms)
+
+  ✓  12 tests/e2e/store.spec.ts:30:3 › about profiles and shop at 1440 (542ms)
+
+  ✓  13 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 390 (881ms)
+
+  ✓  14 tests/e2e/store.spec.ts:47:3 › support links and local-only contact simulation at 1440 (771ms)
+
+  14 passed (20.0s)
+```
+
+Verified the JUnit summary and updated the verification, review and traceability records.

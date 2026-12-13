@@ -38,3 +38,11 @@ def test_live_stock(api, db):
     updated = api.get(URL + "/13").json()
     assert updated["stock"] == 10
     assert api.get(URL, params={"name": "Fleece"}).json() == [updated]
+
+
+def test_missing_schema_is_not_empty_inventory(tmp_path, monkeypatch):
+    monkeypatch.setenv("DATABASE_PATH", str(tmp_path / "uninitialized.sqlite3"))
+    with TestClient(app) as client:
+        response = client.get(URL)
+        assert response.status_code == 503
+        assert response.json()["code"] == "UNAVAILABLE"

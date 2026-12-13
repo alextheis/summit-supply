@@ -137,26 +137,17 @@ export function App() {
           </Routes>
         )}
       </main>
-      {infoPage || pathname === '/' ? (
-        <footer className="home-footer">
-          <div className="wrap">
-            <Brand />
-            <div>
-              <Link to="/shop">Shop</Link>
-              <Link to="/about">About Us</Link>
-              <Link to="/contact">Contact Us</Link>
-            </div>
-            <small>© 2026 Summit Supply · Fictional retailer</small>
+      <footer className="home-footer">
+        <div className="wrap">
+          <Brand />
+          <div>
+            <Link to="/shop">Shop</Link>
+            <Link to="/about">About Us</Link>
+            <Link to="/contact">Contact Us</Link>
           </div>
-        </footer>
-      ) : (
-        <footer>
-          <div className="wrap row">
-            <span>Summit Supply · Fictional retailer</span>
-            <Link to="/contact">Customer support</Link>
-          </div>
-        </footer>
-      )}
+          <small>© 2026 Summit Supply · Fictional retailer</small>
+        </div>
+      </footer>
     </CartProvider>
   )
 }

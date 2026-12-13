@@ -1,6 +1,6 @@
 # Summit Supply | Local quickstart
 
-Foundation preview · See [verified commands](../../README.md). Checkout scenarios, coverage, lint and build subcommands are planned. The current test command runs Python and React tests.
+See the [README](../../README.md) for installation, coverage paths and troubleshooting. Use the [demo guide](../../docs/demo.md) for the recorded walkthrough.
 
 ## First run
 
@@ -18,10 +18,11 @@ In two separate browser profiles, add the last Rechargeable Headlamp. Add socks 
 
 ## Other commands
 
+- `python manage.py e2e` runs Playwright on temporary data. Stop the development server first.
 - `python manage.py test` runs automated tests with isolated databases.
 - `python manage.py coverage` generates coverage reports.
 - `python manage.py lint` runs static checks.
 - `python manage.py build` builds the frontend.
 - `python manage.py reset` restores the seed and deletes local demonstration orders after confirmation. Stop services first and preserve any evidence needed before resetting.
 
-Before handoff, verify clean installation, operating system prerequisites, port conflicts, output locations and troubleshooting steps. No AWS credentials or Docker required.
+No AWS credentials or Docker required. See [verification results](../../docs/verification.md) for tested versions and limitations.

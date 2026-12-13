@@ -47,3 +47,43 @@ The initial component test failed on the missing About module. Following impleme
 The contact test initially failed to resolve the missing module. After implementation 36 Python tests and 11 React tests passed with one Python warning. Ruff and the production build passed. Component tests checked that submissions with and without an order reference cleared fields and made no fetch, XMLHttpRequest.send or Storage.setItem calls.
 
 In-app browser checks at 1440 and 390 pixels showed matching viewport and document widths, with two form columns on desktop and one on mobile. Empty submission showed four errors. Synthetic submissions with and without SS-2026-8F4K2M showed the simulation confirmation. Both homepage support links opened their respective answers. Playwright listed nine tests, including two new contact scenarios. Standalone Playwright execution remains pending.
+
+## Phase 10 verification, December 12, 2026 ET
+
+Setup succeeded in a disposable Git archive of the committed project on macOS using Python 3.12.10, Node 24.20.0 and npm 11.19.0. The working changes were then copied into that installation without the project database or generated originals. This checks the local candidate before commit. A fresh clone of the eventual public repository still needs verification.
+
+| Check | Observed result |
+|---|---|
+| manage.py coverage, Pytest | 43 passed, 299 of 299 statements in services, shared and database. Test modules excluded. One Starlette warning about the httpx test client |
+| manage.py coverage, Vitest | 20 passed across seven files. 337/359 lines (93.87%), 346/407 branches (85.01%) |
+| manage.py lint and build | Ruff, ESLint, TypeScript and Vite passed after corrections |
+| npm audit and pip-audit against requirements.lock | No known vulnerabilities reported at check time |
+| manage.py e2e | 14 launch failures across six files. Chromium failed macOS Mach port registration before assertions. Alternate WebKit and Firefox launches also aborted. No axe or browser pass claimed |
+| GitHub Actions | Workflow prepared locally. No hosted run |
+
+The original React run covered 55.15% of lines. The additional journeys exercise cart restoration, undo, size selection, pricing consent, declines, retry keys and receipt behavior. A cart assertion initially ran before the persistence effect finished. Waiting for the stored value fixed that timing issue. TypeScript then rejected the test dialog helper's inferred receiver. Explicit HTMLDialogElement types fixed the build. Both coverage suites passed on rerun. Browser readiness checks were refined after the launch failure. Discovery alone does not verify their assertions.
+
+### Live services and SQLite
+
+Started both Uvicorn processes and Vite with manage.py start. The inventory request through port 5173 returned HTTP 200. Submitted the same two-line basket twice to port 8002 using distinct idempotency keys. Used manage.py inspect and compared SQLite iterdump output. Only the disposable database was reset.
+
+| State | Ridgeline 28L | Rechargeable Headlamp | Orders |
+|---|---:|---:|---:|
+| Fresh seed | 18 | 1 | 0 |
+| HTTP 201 | 17 | 0 | 1 |
+| HTTP 409 STOCK_CHANGED | 17 | 0 | 1 |
+| After restart | 17 | 0 | 1 |
+
+SS-2026-FB775F contained one of each item at $89.99 and $39.99 with a $129.98 total. The dump after rejection matched the successful state exactly. Restart preserved that dump and inventory returned 200 again. This was an HTTP check independent of the browser.
+
+For automated evidence see tests/integration/test_races.py for synchronized final-unit requests, rollback and lock handling, test_orders.py for validation and replay, test_persistence.py for storage, and frontend/src/app/journeys.test.tsx for React interactions. See [review](review.md) for open work.
+
+### Terminal run and homepage correction, December 12 ET
+
+Alex's Terminal run and the matching JUnit report show 12 of 14 passing in 22.6 seconds. Catalog, checkout, recovery, concurrent size conflict and store scenarios passed. The two failures were axe color-contrast findings on / at 390 and 1440 pixels. The rise keyframes applied 55% opacity to entire sections before scroll entry, including product names, prices, availability and mission text. Removed opacity from both keyframes while preserving translation and reduced-motion behavior. The production build passed. The isolated retest stopped at Chromium Mach port registration in the restricted workspace. Rerun python3 manage.py e2e in Terminal to verify both widths. No axe checks were disabled.
+
+### Successful Terminal retest, December 12 at 10:17 PM ET
+
+After the CSS correction, Alex ran python3 manage.py e2e. The local frontend/coverage/browser.xml records 14 tests in 20.033436 seconds with zero failures, errors or skips. See prompt 135 for terminal evidence. Both 390 and 1440 pixel checks passed on home, About, Contact, shop, product 1, cart and checkout entry. Automated axe checks cover selected WCAG rules. Receipt print styling was emulated without saving a PDF.
+
+Vite initially forwarded the Playwright readiness request for /api/v1/products before Uvicorn accepted connections on port 8001. Both APIs started, the readiness probe recovered and all tests ran. The startup message required no manual intervention.

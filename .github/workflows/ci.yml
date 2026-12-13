@@ -1,0 +1,42 @@
+name: Summit Supply checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.cache/browsers
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python manage.py setup
+      - run: python manage.py lint
+      - run: python manage.py build
+      - run: python manage.py coverage
+      - run: node node_modules/@playwright/test/cli.js install-deps chromium
+        working-directory: frontend
+      - run: python manage.py e2e
+      - run: npm audit --audit-level=high
+        working-directory: frontend
+        if: always()
+      - run: .venv/bin/python -m pip_audit --no-deps --disable-pip -r requirements.lock
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            coverage/python.xml
+            coverage/pytest.xml
+            frontend/coverage/coverage-summary.json
+            frontend/coverage/lcov.info
+            frontend/coverage/browser.xml
