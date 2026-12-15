@@ -2319,3 +2319,167 @@ lets push
 ```
 
 Prepared the prompt log and verification notes for the documentation push to main.
+
+## 165. Documentation push output
+
+Alexander Theis · Codex · December 13, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % git add docs/prompt-log.md docs/verification.md
+
+git commit -m "docs: record successful CI retest and public repository access"
+
+git push origin main
+
+git status
+
+[main 1d8429c] docs: record successful CI retest and public repository access
+
+ 2 files changed, 42 insertions(+)
+
+Enumerating objects: 9, done.
+
+Counting objects: 100% (9/9), done.
+
+Delta compression using up to 10 threads
+
+Compressing objects: 100% (5/5), done.
+
+Writing objects: 100% (5/5), 1.00 KiB | 1.00 MiB/s, done.
+
+Total 5 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+
+remote: Resolving deltas: 100% (4/4), completed with 4 local objects.
+
+To [https://github.com/alextheis/summit-supply.git](https://github.com/alextheis/summit-supply.git)
+
+   5dc2327..1d8429c  main -> main
+
+On branch main
+
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Verified the documentation commit and prepared the recording walkthrough.
+
+## 166. Demonstration length
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+does he want the demo to be 6 minutes?
+```
+
+Checked the Option 1 submission checklist. It suggests 5–8 minutes. Six minutes is the script target.
+
+## 167. Recording script format
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+could you make the script in a format where i can read something and then below you have the action i take
+```
+
+Reformatted the demonstration into short spoken passages, each followed by its on-screen action.
+
+## 168. Terminal working directory
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 CSE5234 % export DATABASE_PATH="$PWD/.cache/recording/take1.sqlite3"
+
+stock() {
+
+python3 manage.py inspect | \
+
+grep -E '^(Units:|Ridgeline 28L|Rechargeable Headlamp|Orders:|SS-)'
+
+}
+
+stock
+
+/Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/alextheis/Classes/OSU/AU 26/CSE5234/manage.py': [Errno 2] No such file or directory
+
+alextheis@Alexanders-MacBook-Air-2 CSE5234 % stock                                                     
+
+/Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/alextheis/Classes/OSU/AU 26/CSE5234/manage.py': [Errno 2] No such file or directory
+
+alextheis@Alexanders-MacBook-Air-2 CSE5234 %
+```
+
+Verified the corrected working directory and recording database path.
+
+## 169. Demo inventory check
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+alextheis@Alexanders-MacBook-Air-2 Final Exam % export DATABASE_PATH="$PWD/.cache/recording/take1.sqlite3"
+
+stock() {
+
+python3 manage.py inspect | \
+
+grep -E '^(Units:|Ridgeline 28L|Rechargeable Headlamp|Orders:|SS-)'
+
+}
+
+stock
+
+Units: 285
+
+Ridgeline 28L Daypack [DEFAULT] 18
+
+Rechargeable Headlamp [DEFAULT] 1
+
+Orders:
+
+alextheis@Alexanders-MacBook-Air-2 Final Exam %
+```
+
+Alex verified the initial stock and empty order list in the recording database.
+
+## 170. Demo requirements
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+is it required that i show two users ordering the same thing? cant i just walk through the page and complete an order?
+```
+
+Checked the recording requirements and the single-shopper alternative for demonstrating rejection.
+
+## 171. One-window demonstration
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+could you make a script for the simpler approach
+```
+
+Prepared a single-browser SAY/DO script with one live checkout and a separate, verified stock rejection test.
+
+## 172. Demo database reset
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+how do i reset the db
+```
+
+Provided instructions for resetting only the recording database.
+
+## 173. Recording completed
+
+Alexander Theis · Codex · December 14, 2026
+
+```text
+okay the video is done
+```
+
+Alex reported completing the video. Checked the submission checklist and prepared a standalone copy of the prompt log. Video content was not independently reviewed.
